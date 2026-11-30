@@ -2,9 +2,6 @@
 
 **Ukuran berkas Parquet × selektivitas kueri pada lakehouse simpul tunggal (Trino + Iceberg + MinIO)**
 
-> **SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE.**
-> Hasil di `acuan/` dijalankan **pembimbing**, bukan Desman. Hasil yang kamu jalankan sendiri dengan paket ini tercatat atas nama akunmu, di `results-sup/` dan `log/`. Kedua kelompok hasil **tidak digabung**. Pemakaian hasil reproduksi di skripsi atau artikel menunggu keputusan pembimbing.
-
 | Saya ingin… | Baca |
 |---|---|
 | memahami hasil penelitian dalam 5 menit | [Bagian 1](#1-ringkasan-eksekutif) |
@@ -39,7 +36,7 @@ Di tabel Iceberg, ukuran berkas Parquet bisa diatur. Berkas kecil memudahkan Tri
 
 ![Median latensi per kueri, selektivitas, dan ukuran berkas pada run acuan m7a](gambar/gambar-1-latensi.png)
 
-*Median latensi run acuan m7a. Data: `acuan/m7a/results/T9/condition_summary.csv`. Gambar lain ada di [`gambar/`](gambar/).*
+*Median latensi run acuan m7a. Data:* `acuan/m7a/results/T9/condition_summary.csv`*. Gambar lain ada di* [`gambar/`](gambar/)*.*
 
 Median latensi Q2 (ms):
 
@@ -165,7 +162,7 @@ Cek alamat IP internetmu (di PowerShell, pakai `curl.exe`):
 curl -s https://checkip.amazonaws.com
 ```
 
-Kirim isi `dsic2604.pub` dan alamat IP itu ke pembimbing. **Berkas `dsic2604` tanpa `.pub` adalah kunci privat; jangan pernah dikirim ke siapa pun.** Pembimbing lalu memberimu nama akun (`<akun>`) dan alamat VM (`<IP_VM>`). Bila IP-mu berubah, misalnya karena pindah jaringan, kabari pembimbing. SSH hanya menerima IP yang terdaftar.
+Kirim isi `dsic2604.pub` dan alamat IP itu ke pembimbing. **Berkas** `dsic2604` **tanpa** `.pub` **adalah kunci privat; jangan pernah dikirim ke siapa pun.** Pembimbing lalu memberimu nama akun (`<akun>`) dan alamat VM (`<IP_VM>`). Bila IP-mu berubah, misalnya karena pindah jaringan, kabari pembimbing. SSH hanya menerima IP yang terdaftar.
 
 ### 4.1 Masuk dan buat folder kerjamu
 
@@ -183,7 +180,7 @@ mkdir "/data/dsic-2604/repro-$USER" && tar -xzf /data/dsic-2604/repro-dsic-2604.
 cd "/data/dsic-2604/repro-$USER"
 ```
 
-**Sebelum lanjut, isi Bagian A di `docs/LEMBAR-KERJA.md`**, yaitu dugaanmu tentang hasilnya. Dugaan ini hanya berguna bila ditulis sebelum run.
+**Sebelum lanjut, isi Bagian A di** `docs/LEMBAR-KERJA.md`, yaitu dugaanmu tentang hasilnya. Dugaan ini hanya berguna bila ditulis sebelum run.
 
 ### 4.2 Siapkan stack dan data
 
@@ -209,7 +206,7 @@ Bila pembimbing memberi lokasi dataset di VM, tambahkan lokasinya: `… bash rep
 bash repro.sh cek
 ```
 
-Lanjutkan hanya bila baris terakhirnya **`Hasil: 0 penolakan`**. Pemeriksaan ini mencakup kode, akses Docker, CPU, disk, kontainer lain, biner MinIO, dan dataset. `PAKSA=ya` bisa melewati penolakan, tetapi pemakaiannya tercatat di log dan laporan banding. Jangan dipakai tanpa izin pembimbing.
+Lanjutkan hanya bila baris terakhirnya `Hasil: 0 penolakan`. Pemeriksaan ini mencakup kode, akses Docker, CPU, disk, kontainer lain, biner MinIO, dan dataset. `PAKSA=ya` bisa melewati penolakan, tetapi pemakaiannya tercatat di log dan laporan banding. Jangan dipakai tanpa izin pembimbing.
 
 ### 4.3 Periksa analisis acuan
 
@@ -390,15 +387,15 @@ uv run --no-project --python 3.11 --with-requirements sup/docker/requirements-cl
 
 **Pengujian paket per 30 November 2026:**
 
-| Bagian | Status |
-|---|---|
-| Analisis dari log mentah | Diuji: 62/62 berkas cocok; uji unit 4/4 lulus |
-| Pembanding hasil | Diuji: acuan vs acuan; Lightsail vs m7a (18/18 butir A sama); 7 perbedaan buatan semuanya terdeteksi |
-| Compose | Dibandingkan per nilai dengan konfigurasi run acuan. Yang berbeda hanya jalur folder, digest citra, cara membangun citra Spark, dan satu variabel agar Python tidak menulis cache |
-| Citra | Digest keenam citra publik yang dikunci masih ada di registry (dicek 30 November 2026). Pembangunan citra belum diuji ulang |
-| Alur kegagalan, arsip, dan penolakan | Diuji di laptop dengan Docker **tiruan**; sebagian juga di VM (lihat baris berikutnya) |
-| **Run lengkap dengan `repro.sh` di VM** | **Diuji pembimbing pada 30 November 2026** (versi kode `repro-f8b1575e7df5`): dari `siapkan` sampai `kemas`, ke-24 langkah berhasil. Setelah itu hanya log kontainer, pencatatan timer, dan satu komentar yang diubah. Versi ini (`repro-97e9104d540b`) diuji terpisah di VM dengan mematikan kontainer Spark di tengah T3b. Rangkaian berhenti, log tersimpan, run ulang ditolak, dan arsip berfungsi. Run lengkapnya tidak diulang |
-| Akun mahasiswa (bukan admin), unduhan Zenodo, dan pembangunan citra dari awal | **Belum diuji (NOT VERIFIED).** Uji coba memakai akun admin, serta dataset dan citra yang sudah ada di VM |
+| Bagian                                                                        | Status                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Analisis dari log mentah                                                      | Diuji: 62/62 berkas cocok; uji unit 4/4 lulus                                                                                                                                                                                                                                                                                                                                                                                        |
+| Pembanding hasil                                                              | Diuji: acuan vs acuan; Lightsail vs m7a (18/18 butir A sama); 7 perbedaan buatan semuanya terdeteksi                                                                                                                                                                                                                                                                                                                                 |
+| Compose                                                                       | Dibandingkan per nilai dengan konfigurasi run acuan. Yang berbeda hanya jalur folder, digest citra, cara membangun citra Spark, dan satu variabel agar Python tidak menulis cache                                                                                                                                                                                                                                                    |
+| Citra                                                                         | Digest keenam citra publik yang dikunci masih ada di registry (dicek 30 November 2026). Pembangunan citra belum diuji ulang                                                                                                                                                                                                                                                                                                          |
+| Alur kegagalan, arsip, dan penolakan                                          | Diuji di laptop dengan Docker **tiruan**; sebagian juga di VM (lihat baris berikutnya)                                                                                                                                                                                                                                                                                                                                               |
+| **Run lengkap dengan** `repro.sh` **di VM**                                   | **Diuji pembimbing pada 30 November 2026** (versi kode `repro-f8b1575e7df5`): dari `siapkan` sampai `kemas`, ke-24 langkah berhasil. Setelah itu hanya log kontainer, pencatatan timer, dan satu komentar yang diubah. Versi ini (`repro-97e9104d540b`) diuji terpisah di VM dengan mematikan kontainer Spark di tengah T3b. Rangkaian berhenti, log tersimpan, run ulang ditolak, dan arsip berfungsi. Run lengkapnya tidak diulang |
+| Akun mahasiswa (bukan admin), unduhan Zenodo, dan pembangunan citra dari awal | **Belum diuji (NOT VERIFIED).** Uji coba memakai akun admin, serta dataset dan citra yang sudah ada di VM                                                                                                                                                                                                                                                                                                                            |
 
 **Lisensi dataset.** Halaman Zenodo mencantumkan **CC-BY-NC-SA-4.0** (dicek 30 November 2026), sedangkan `source_manifest.csv` di repo mahasiswa mencantumkan CC-BY-NC-4.0. Sebelum data atau turunannya dibagikan, pastikan dulu lisensinya; ikuti yang tercantum di Zenodo. Dataset tidak disertakan di paket ini.
 
