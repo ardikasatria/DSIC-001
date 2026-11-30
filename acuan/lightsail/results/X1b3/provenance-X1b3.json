@@ -1,0 +1,13 @@
+{
+  "study_commit": "ad948c5",
+  "profile": "lightsail-t3.xlarge|trino476-cpuset1-3-cpus3-mem8g|minio-cpu0-mem3g|DL-19",
+  "config_sha256": {
+    "configs/queries.yaml": "f9adffef090deed99430e24cbc63bdf676c0c86a640cf81031f739fb54f36c66",
+    "infra/trino/catalog/iceberg.properties": "fe20eeb09df0480badbb8cf5a3e80e502caebfa2457c4972c7dd566c083ceb40",
+    "sup/docker/compose.yaml": "9d0e004f99ba79f1de6be806c7b6ba3a94802954354c93cc559f15869d6e0ef8",
+    "sup/lib.py": "de75805b3e2e9c226abdc2985d3b80610ac500591bc56eb395a7e7b4c9c19aee",
+    "sup/plans/X1b3.yaml": "5d5489e81bed7353c5407b0600c13cab62d3d01188d171d229af01921cd042e9",
+    "results-sup/T5/bands_ais_pos.yaml": "b8628a61d5e17d27d2f12a4aa5c6de5181cfd6d801c995d590d5a73784a4055e",
+    "sup/bench.py": "1b6d2ca14f3fbbf0ccdf0102aacd69dcdced686245d18bea935016ea6a1564a4"
+  }
+}

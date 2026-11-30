@@ -1,0 +1,18 @@
+run_id=T5-calibrate-anchors
+mode=client
+cmd=sup/t5_calibrate.py anchors
+study_commit=09ab22c
+start_utc=2026-11-23T14:51:09Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T5-calibrate-anchors pid=30444 user=ardika mulai=2026-11-23T14:51:09Z
+--- docker ps
+dsic2604sup-trino-1 Up About a minute (healthy)
+dsic2604sup-iceberg-rest-1 Up 5 minutes (healthy)
+dsic2604sup-minio-1 Up 9 minutes (healthy)
+--- uptime
+ 14:51:09 up 34 min,  1 user,  load average: 5.53, 3.39, 1.71
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:51:42Z

@@ -1,0 +1,6 @@
+P=1 2026-11-22T16:40:41Z
+cpuset=1 nanocpus=1000000000 mem=8589934592
+nproc=1
+-XX:MaxHeapSize=6872367104
+-XX:SoftMaxHeapSize=6872367104
+task_concurrency	2	2	integer	Default number of local parallel jobs per worker

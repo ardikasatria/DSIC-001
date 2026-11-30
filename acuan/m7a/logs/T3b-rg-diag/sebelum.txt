@@ -1,0 +1,18 @@
+run_id=T3b-rg-diag
+mode=client
+cmd=sup/t3_rg_diag.py ais_pos_08 ais_pos_16 ais_pos_32 ais_pos_64
+study_commit=09ab22c
+start_utc=2026-11-23T14:50:32Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T3b-rg-diag pid=28562 user=ardika mulai=2026-11-23T14:50:32Z
+--- docker ps
+dsic2604sup-trino-1 Up About a minute (healthy)
+dsic2604sup-iceberg-rest-1 Up 4 minutes (healthy)
+dsic2604sup-minio-1 Up 8 minutes (healthy)
+--- uptime
+ 14:50:32 up 33 min,  1 user,  load average: 4.45, 3.00, 1.52
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:50:45Z

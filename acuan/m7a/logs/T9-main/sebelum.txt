@@ -1,0 +1,18 @@
+run_id=T9-main
+mode=client
+cmd=sup/t9_analysis.py main
+study_commit=09ab22c
+start_utc=2026-11-23T14:59:34Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T9-main pid=49766 user=ardika mulai=2026-11-23T14:59:34Z
+--- docker ps
+dsic2604sup-trino-1 Up 10 minutes (healthy)
+dsic2604sup-iceberg-rest-1 Up 14 minutes (healthy)
+dsic2604sup-minio-1 Up 17 minutes (healthy)
+--- uptime
+ 14:59:34 up 42 min,  1 user,  load average: 7.36, 7.42, 4.53
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T15:00:03Z

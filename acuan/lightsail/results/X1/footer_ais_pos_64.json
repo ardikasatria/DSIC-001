@@ -1,0 +1,147 @@
+{
+ "generated_utc": "2026-11-22T15:04:24.428404+00:00",
+ "trino_session_iceberg_parquet": [
+  [
+   "iceberg.parquet_ignore_statistics",
+   "false",
+   "false",
+   "boolean",
+   "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+  ],
+  [
+   "iceberg.parquet_max_read_block_row_count",
+   "8192",
+   "8192",
+   "integer",
+   "Parquet: Maximum number of rows read in a batch"
+  ],
+  [
+   "iceberg.parquet_max_read_block_size",
+   "16MB",
+   "16MB",
+   "varchar",
+   "Parquet: Maximum size of a block to read"
+  ],
+  [
+   "iceberg.parquet_small_file_threshold",
+   "3MB",
+   "3MB",
+   "varchar",
+   "Parquet: Size below which a parquet file will be read entirely"
+  ],
+  [
+   "iceberg.parquet_use_bloom_filter",
+   "true",
+   "true",
+   "boolean",
+   "Use Parquet Bloom filters"
+  ],
+  [
+   "iceberg.parquet_vectorized_decoding_enabled",
+   "true",
+   "true",
+   "boolean",
+   "Enable using Java Vector API for faster decoding of parquet files"
+  ],
+  [
+   "iceberg.parquet_writer_batch_size",
+   "10000",
+   "10000",
+   "integer",
+   "Parquet: Maximum number of rows passed to the writer in each batch"
+  ],
+  [
+   "iceberg.parquet_writer_block_size",
+   "128MB",
+   "128MB",
+   "varchar",
+   "Parquet: Writer block size"
+  ],
+  [
+   "iceberg.parquet_writer_page_size",
+   "1048576B",
+   "1048576B",
+   "varchar",
+   "Parquet: Writer page size"
+  ],
+  [
+   "iceberg.parquet_writer_page_value_count",
+   "60000",
+   "60000",
+   "integer",
+   "Parquet: Writer page row count"
+  ]
+ ],
+ "table": "ais_pos_64",
+ "n_files": 8,
+ "files": [
+  {
+   "file": "00000-431-644b53f8-1bf4-4a54-88a1-72c4e73fbbd4-0-00001.parquet",
+   "record_count": 2379760,
+   "iceberg_lower": "2023-06-30T23:58:37+00:00",
+   "iceberg_upper": "2023-07-12T20:49:34+00:00",
+   "physical_type": "INT64",
+   "logical_type": "Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+   "arrow_type": "timestamp[us, tz=UTC]",
+   "created_by": "parquet-mr version 1.15.2 (build 859eac165b08f927fa14590c33bc5f476405fb68)",
+   "row_groups": [
+    {
+     "rg": 0,
+     "rows": 455220,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-06-30 23:58:37+00:00",
+     "max": "2023-07-03 07:49:04+00:00"
+    },
+    {
+     "rg": 1,
+     "rows": 330467,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-03 07:49:05+00:00",
+     "max": "2023-07-05 01:43:03+00:00"
+    },
+    {
+     "rg": 2,
+     "rows": 457548,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-05 01:43:04+00:00",
+     "max": "2023-07-07 08:21:06+00:00"
+    },
+    {
+     "rg": 3,
+     "rows": 252310,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-07 08:21:07+00:00",
+     "max": "2023-07-08 11:24:08+00:00"
+    },
+    {
+     "rg": 4,
+     "rows": 252035,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-08 11:24:09+00:00",
+     "max": "2023-07-09 14:23:33+00:00"
+    },
+    {
+     "rg": 5,
+     "rows": 252222,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-09 14:23:34+00:00",
+     "max": "2023-07-10 20:12:38+00:00"
+    },
+    {
+     "rg": 6,
+     "rows": 379958,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-10 20:12:39+00:00",
+     "max": "2023-07-12 20:49:34+00:00"
+    }
+   ]
+  }
+ ]
+}

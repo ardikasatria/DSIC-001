@@ -1,0 +1,79 @@
+{
+ "criterion": "|x - median| > 3 x IQR per varian (DL-16)",
+ "flagged": [
+  {
+   "rep": 1,
+   "pos_in_rep": 0,
+   "target_file_size_mib": 64,
+   "wall_seconds": 17.421503665000273
+  },
+  {
+   "rep": 1,
+   "pos_in_rep": 1,
+   "target_file_size_mib": 8,
+   "wall_seconds": 9.213435044000107
+  },
+  {
+   "rep": 3,
+   "pos_in_rep": 1,
+   "target_file_size_mib": 8,
+   "wall_seconds": 8.493629006999981
+  },
+  {
+   "rep": 4,
+   "pos_in_rep": 1,
+   "target_file_size_mib": 8,
+   "wall_seconds": 8.998952427999939
+  },
+  {
+   "rep": 4,
+   "pos_in_rep": 3,
+   "target_file_size_mib": 16,
+   "wall_seconds": 9.160013974999856
+  },
+  {
+   "rep": 5,
+   "pos_in_rep": 0,
+   "target_file_size_mib": 8,
+   "wall_seconds": 8.793465009999636
+  },
+  {
+   "rep": 6,
+   "pos_in_rep": 1,
+   "target_file_size_mib": 32,
+   "wall_seconds": 11.273276515000362
+  }
+ ],
+ "sensitivity_no_outliers_vs_32": {
+  "8": {
+   "n_pairs": 25,
+   "median_diff_s": -0.3314592300012009,
+   "rel": -0.03942836583886511,
+   "ci95_pct": [
+    -0.5457289729993136,
+    -0.19195359599962103
+   ],
+   "wilcoxon_p": 1.1920928955078125e-07
+  },
+  "16": {
+   "n_pairs": 28,
+   "median_diff_s": -0.4291069129999414,
+   "rel": -0.05083853638473143,
+   "ci95_pct": [
+    -0.6473989544997494,
+    -0.33728458299947306
+   ],
+   "wilcoxon_p": 2.2351741790771484e-08
+  },
+  "64": {
+   "n_pairs": 28,
+   "median_diff_s": 0.9298544189996392,
+   "rel": 0.11016470786342916,
+   "ci95_pct": [
+    0.8013267874989642,
+    1.1117488840000087
+   ],
+   "wilcoxon_p": 2.2351741790771484e-08
+  }
+ }
+}

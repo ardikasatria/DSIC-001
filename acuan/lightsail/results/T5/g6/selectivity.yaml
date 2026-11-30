@@ -1,0 +1,53 @@
+# SUPERVISOR PROPOSED SOLUTION — frozen_windows_sup ditambahkan oleh sup/t5_calibrate.py
+selectivity:
+  predicate_axis: Date
+  target_bands:
+  - 0.0001
+  - 0.001
+  - 0.01
+  - 0.05
+  - 0.1
+  - 0.5
+  optional_full_scan: 1.0
+  definition: matched_rows / total_rows
+  use_measured_selectivity_for_analysis: true
+  freeze_boundaries_before_main_benchmark: true
+  band_relative_tolerance: 0.2
+  require_monotonic_measured_bands: true
+  observation:
+    start: 2023-07-01
+    end: 2023-09-30
+    days: 92
+    total_rows: 19014229
+  uniform_window_estimate:
+    0.0001: 13 menit (~1.9k baris)
+    0.001: 2.2 jam (~19k baris)
+    0.01: 22 jam (~190k baris)
+    0.05: 4.6 hari (~951k baris)
+    0.1: 9.2 hari (~1.9jt baris)
+    0.5: 46 hari (~9.5jt baris)
+  frozen_windows_sup:
+    '0.0001':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-07-07 00:13:50'
+      measured: 9.998e-05
+    '0.001':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-07-07 02:22:59'
+      measured: 0.00100004
+    '0.01':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-07-07 20:14:18'
+      measured: 0.00999998
+    '0.05':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-07-11 12:25:49'
+      measured: 0.04999987
+    '0.10':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-07-16 11:47:04'
+      measured: 0.09999995
+    '0.50':
+      start_ts: '2023-07-07 00:00:00'
+      end_ts: '2023-08-20 09:17:57'
+      measured: 0.49999987

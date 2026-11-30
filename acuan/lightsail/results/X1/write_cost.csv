@@ -1,0 +1,5 @@
+kind,rep,dataset,target_file_size_mib,rg_target_mib,shuffled,ntz,partitions,table_name,row_count,wall_seconds,recorded_at
+ntz,1,pos,8,6,False,True,52,ais_pos_08_ntz,19014229,64.39208307489753,2026-11-22T15:00:07.952718+00:00
+ntz,1,pos,16,6,False,True,28,ais_pos_16_ntz,19014229,48.248015658929944,2026-11-22T15:00:56.708365+00:00
+ntz,1,pos,32,6,False,True,15,ais_pos_32_ntz,19014229,43.713034278247505,2026-11-22T15:01:40.779425+00:00
+ntz,1,pos,64,6,False,True,8,ais_pos_64_ntz,19014229,47.345599714200944,2026-11-22T15:02:28.484184+00:00

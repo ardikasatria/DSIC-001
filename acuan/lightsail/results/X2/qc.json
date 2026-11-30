@@ -1,0 +1,65 @@
+{
+ "P1": {
+  "generated_utc": "2026-11-22T16:54:21.172627+00:00",
+  "rows_total": 1152,
+  "measured": 960,
+  "finished": 960,
+  "failed": 0,
+  "missing_telemetry_rows": 0,
+  "result_equivalence_conditions_with_1_hash": 12,
+  "result_equivalence_conditions": 12,
+  "steal_fraction_of_host_jiffies": 0.0019190571650745864,
+  "queued_ms_max": 13.48,
+  "study_commits": [
+   "ad948c5"
+  ],
+  "tau_noise": 0.3133960897900074,
+  "blocks": 10,
+  "crossover_asli": 0,
+  "crossover_rows_asli": [],
+  "crossover_ntz": 0,
+  "crossover_rows_ntz": []
+ },
+ "P2": {
+  "generated_utc": "2026-11-22T16:54:27.913849+00:00",
+  "rows_total": 1152,
+  "measured": 960,
+  "finished": 960,
+  "failed": 0,
+  "missing_telemetry_rows": 0,
+  "result_equivalence_conditions_with_1_hash": 12,
+  "result_equivalence_conditions": 12,
+  "steal_fraction_of_host_jiffies": 0.002273130640162737,
+  "queued_ms_max": 6.56,
+  "study_commits": [
+   "ad948c5"
+  ],
+  "tau_noise": 0.3133960897900074,
+  "blocks": 10,
+  "crossover_asli": 0,
+  "crossover_rows_asli": [],
+  "crossover_ntz": 0,
+  "crossover_rows_ntz": []
+ },
+ "P3": {
+  "generated_utc": "2026-11-22T16:54:34.401729+00:00",
+  "rows_total": 6912,
+  "measured": 4320,
+  "finished": 2880,
+  "failed": 0,
+  "missing_telemetry_rows": 0,
+  "result_equivalence_conditions_with_1_hash": 12,
+  "result_equivalence_conditions": 12,
+  "steal_fraction_of_host_jiffies": 0.0018456368064768724,
+  "queued_ms_max": 19.37,
+  "study_commits": [
+   "ad948c5"
+  ],
+  "tau_noise": 0.3133960897900074,
+  "blocks": 30,
+  "crossover_asli": 0,
+  "crossover_rows_asli": [],
+  "crossover_ntz": 0,
+  "crossover_rows_ntz": []
+ }
+}

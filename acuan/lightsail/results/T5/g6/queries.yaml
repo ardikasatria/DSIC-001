@@ -1,0 +1,43 @@
+# SUPERVISOR PROPOSED SOLUTION — jendela ditulis ulang oleh sup/t5_calibrate.py (DL-09)
+queries:
+  Q1:
+    description: Predicate Scan Count
+    template: 'SELECT COUNT(*) AS n  FROM {table_name}  WHERE "Date" BETWEEN TIMESTAMP
+      ''{start_ts}'' AND TIMESTAMP ''{end_ts}''
+
+      '
+  Q2:
+    description: Selective Aggregate
+    template: "SELECT CAST(AVG(\"SpeedOverGround\") AS DOUBLE) AS avg_sog, \n    \
+      \   CAST(MAX(\"SpeedOverGround\") AS DOUBLE) AS max_sog \nFROM {table_name}\
+      \  WHERE \"Date\" BETWEEN TIMESTAMP '{start_ts}' AND TIMESTAMP '{end_ts}'\n"
+  Q3:
+    description: Selective Group By
+    template: "SELECT \"MessageType\", COUNT(*) AS n, \n       CAST(AVG(\"SpeedOverGround\"\
+      ) AS DOUBLE) AS avg_sog \nFROM {table_name}  WHERE \"Date\" BETWEEN TIMESTAMP\
+      \ '{start_ts}' AND TIMESTAMP '{end_ts}'  GROUP BY \"MessageType\"  ORDER BY\
+      \ \"MessageType\"\n"
+  Q4:
+    description: Entity Robustness (Q4)
+    template: 'SELECT *  FROM {table_name}  WHERE "Mmsi" = {mmsi}  ORDER BY "Date"
+
+      '
+selectivity_bands:
+  '0.0001':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 00:13:50'
+  '0.001':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 02:22:59'
+  '0.01':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 20:14:18'
+  '0.05':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-11 12:25:49'
+  '0.10':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-16 11:47:04'
+  '0.50':
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-08-20 09:17:57'

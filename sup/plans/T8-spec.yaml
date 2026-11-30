@@ -1,0 +1,12 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# T8 replikasi AIS_SPEC (Bagian 3.10 butir 2): band S1/S4/S6 dikalibrasi ulang di AIS_SPEC,
+# Q1-Q3, 4 varian, 2 + 10 blok.
+run_id: T8-spec
+bands_file: results-sup/T5/bands_ais_spec.yaml
+tables: {"8": ais_spec_08, "16": ais_spec_16, "32": ais_spec_32, "64": ais_spec_64}
+queries: [Q1, Q2, Q3]
+bands: [S1, S4, S6]
+warmup_blocks: 2
+measured_blocks: 10
+seed_base: 8200
+output: results-sup/T8-spec/runs.jsonl

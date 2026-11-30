@@ -1,0 +1,21 @@
+a,b,from,to,families,replicated_families,direction,crossover,Q1_c1,Q1_c2,Q1_c3,Q1_label,Q2_c1,Q2_c2,Q2_c3,Q2_label,Q3_c1,Q3_c2,Q3_c3,Q3_label
+16,32,S1,S2,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,False,False,zona ketidakpastian
+16,32,S2,S3,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,False,False,zona ketidakpastian
+16,32,S3,S4,"Q1,Q2,Q3",0,,False,False,False,False,zona ketidakpastian,False,True,False,tanpa perubahan tanda,False,False,False,zona ketidakpastian
+16,32,S4,S5,"Q1,Q2,Q3",0,,False,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian
+16,32,S5,S6,"Q1,Q2,Q3",0,,False,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian
+64,32,S1,S2,"Q1,Q2,Q3",0,,False,False,True,True,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+64,32,S2,S3,"Q1,Q2,Q3",0,,False,True,False,False,kandidat (hanya kriteria 1),False,False,False,zona ketidakpastian,True,False,False,kandidat (hanya kriteria 1)
+64,32,S3,S4,"Q1,Q2,Q3",0,,False,False,False,False,zona ketidakpastian,True,False,False,kandidat (hanya kriteria 1),True,False,False,kandidat (hanya kriteria 1)
+64,32,S4,S5,"Q1,Q2,Q3",0,,False,True,False,False,kandidat (hanya kriteria 1),True,False,False,kandidat (hanya kriteria 1),False,False,False,zona ketidakpastian
+64,32,S5,S6,"Q1,Q2,Q3",0,,False,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian,False,False,False,zona ketidakpastian
+8,32,S1,S2,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,32,S2,S3,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,32,S3,S4,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,32,S4,S5,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,32,S5,S6,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,64,S1,S2,"Q1,Q2,Q3",0,,False,False,True,True,tanpa perubahan tanda,False,True,True,tanpa perubahan tanda,False,True,True,tanpa perubahan tanda
+8,64,S2,S3,"Q1,Q2,Q3",0,,False,False,True,True,tanpa perubahan tanda,False,True,True,tanpa perubahan tanda,False,True,True,tanpa perubahan tanda
+8,64,S3,S4,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,64,S4,S5,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda
+8,64,S5,S6,"Q1,Q2,Q3",0,,False,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda,False,True,False,tanpa perubahan tanda

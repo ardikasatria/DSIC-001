@@ -1,0 +1,18 @@
+run_id=T7-main
+mode=client
+cmd=sup/bench.py sup/plans/T7-main.yaml
+study_commit=09ab22c
+start_utc=2026-11-23T14:52:01Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T7-main pid=33120 user=ardika mulai=2026-11-23T14:52:01Z
+--- docker ps
+dsic2604sup-trino-1 Up 2 minutes (healthy)
+dsic2604sup-iceberg-rest-1 Up 6 minutes (healthy)
+dsic2604sup-minio-1 Up 10 minutes (healthy)
+--- uptime
+ 14:52:01 up 35 min,  1 user,  load average: 7.82, 4.36, 2.13
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:54:20Z

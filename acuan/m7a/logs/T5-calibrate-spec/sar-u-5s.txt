@@ -1,0 +1,4 @@
+Linux 7.0.0-1018-aws (vm-dsic-01) 	11/23/26 	_x86_64_	(8 CPU)
+
+14:51:42        CPU     %user     %nice   %system   %iowait    %steal     %idle
+14:51:47        all     53.74      0.00      4.42      0.15      0.00     41.69

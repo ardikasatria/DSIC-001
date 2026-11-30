@@ -1,0 +1,99 @@
+{
+ "generated_utc": "2026-11-22T15:04:24.778964+00:00",
+ "trino_session_iceberg_parquet": [
+  [
+   "iceberg.parquet_ignore_statistics",
+   "false",
+   "false",
+   "boolean",
+   "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+  ],
+  [
+   "iceberg.parquet_max_read_block_row_count",
+   "8192",
+   "8192",
+   "integer",
+   "Parquet: Maximum number of rows read in a batch"
+  ],
+  [
+   "iceberg.parquet_max_read_block_size",
+   "16MB",
+   "16MB",
+   "varchar",
+   "Parquet: Maximum size of a block to read"
+  ],
+  [
+   "iceberg.parquet_small_file_threshold",
+   "3MB",
+   "3MB",
+   "varchar",
+   "Parquet: Size below which a parquet file will be read entirely"
+  ],
+  [
+   "iceberg.parquet_use_bloom_filter",
+   "true",
+   "true",
+   "boolean",
+   "Use Parquet Bloom filters"
+  ],
+  [
+   "iceberg.parquet_vectorized_decoding_enabled",
+   "true",
+   "true",
+   "boolean",
+   "Enable using Java Vector API for faster decoding of parquet files"
+  ],
+  [
+   "iceberg.parquet_writer_batch_size",
+   "10000",
+   "10000",
+   "integer",
+   "Parquet: Maximum number of rows passed to the writer in each batch"
+  ],
+  [
+   "iceberg.parquet_writer_block_size",
+   "128MB",
+   "128MB",
+   "varchar",
+   "Parquet: Writer block size"
+  ],
+  [
+   "iceberg.parquet_writer_page_size",
+   "1048576B",
+   "1048576B",
+   "varchar",
+   "Parquet: Writer page size"
+  ],
+  [
+   "iceberg.parquet_writer_page_value_count",
+   "60000",
+   "60000",
+   "integer",
+   "Parquet: Writer page row count"
+  ]
+ ],
+ "table": "ais_pos_08_ntz",
+ "n_files": 52,
+ "files": [
+  {
+   "file": "00003-12-0de855df-ecb4-413b-81dc-db91fd313e77-0-00001.parquet",
+   "record_count": 322275,
+   "iceberg_lower": "2023-07-06T18:29:12",
+   "iceberg_upper": "2023-07-08T06:57:36",
+   "physical_type": "INT64",
+   "logical_type": "Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false)",
+   "arrow_type": "timestamp[us]",
+   "created_by": "parquet-mr version 1.15.2 (build 859eac165b08f927fa14590c33bc5f476405fb68)",
+   "row_groups": [
+    {
+     "rg": 0,
+     "rows": 322275,
+     "has_stats": true,
+     "has_min_max": true,
+     "min": "2023-07-06 18:29:12",
+     "max": "2023-07-08 06:57:36"
+    }
+   ]
+  }
+ ]
+}

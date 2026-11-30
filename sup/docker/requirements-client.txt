@@ -1,0 +1,13 @@
+# Versi dipatok; batas bawah dari pyproject.toml Desman.
+pyarrow==17.0.0
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+statsmodels==0.14.4
+matplotlib==3.9.2
+pyyaml==6.0.2
+requests==2.32.3
+psutil==6.1.0
+trino==0.331.0
+boto3==1.35.99
+pytest==8.3.4

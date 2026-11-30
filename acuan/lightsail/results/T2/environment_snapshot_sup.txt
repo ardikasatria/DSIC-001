@@ -1,0 +1,159 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# Snapshot lingkungan run pembimbing DSIC-2604 (DL-19). Diambil 2026-11-21T02:25:59Z
+study_commit: 34da45b
+
+### host
+ip-172-26-7-53
+Linux ip-172-26-7-53 7.0.0-1012-aws #12~24.04.1-Ubuntu SMP PREEMPT Wed Aug 12 14:00:57 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+VERSION_ID="24.04"
+CPU(s):                                  4
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                2 MiB (2 instances)
+L3 cache:                                35.8 MiB (1 instance)
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+               total        used        free      shared  buff/cache   available
+Mem:     16550281216  1875947520   455385088     3244032 14590492672 14674333696
+Swap:              0           0           0
+/dev/root      331712798720 43293413376 288402608128  14% /
+ext4   /dev/nvme0n1p1
+tsc
+instance-type (IMDS): t3.xlarge
+
+### docker
+server 29.8.2 client 29.8.2
+Docker Compose version v5.6.0
+cgroup=2 driver=overlayfs storage=/var/lib/docker
+
+### citra (tag, ID, digest repo)
+dsic2604sup/minio:RELEASE.2025-04-22T22-12-26Z  id=sha256:26ae83b1a100a05d93b1ea33ae59a8526ac5ac91857fbc3b8e7f14422bf3d770  repodigest=dsic-lab/minio@sha256:26ae83b1a100a05d93b1ea33ae59a8526ac5ac91857fbc3b8e7f14422bf3d770,dsic2604sup/minio@sha256:26ae83b1a100a05d93b1ea33ae59a8526ac5ac91857fbc3b8e7f14422bf3d770
+dsic2604sup/client:py311  id=sha256:08053d77b106c5a7f55ed3564306289e286e39b23f590cc2a542364634882b90  repodigest=dsic2604sup/client@sha256:08053d77b106c5a7f55ed3564306289e286e39b23f590cc2a542364634882b90
+apache/iceberg-rest-fixture:1.9.1  id=sha256:1cd0b86579b423cf260508bc8bdbb0220268f2447b86ddef71482baf74aca1d7  repodigest=apache/iceberg-rest-fixture@sha256:1cd0b86579b423cf260508bc8bdbb0220268f2447b86ddef71482baf74aca1d7
+trinodb/trino:476  id=sha256:00125e40d063bc4816d165482f6044872b18b56026fb959d3b28ce1f96ffbbee  repodigest=trinodb/trino@sha256:00125e40d063bc4816d165482f6044872b18b56026fb959d3b28ce1f96ffbbee
+dsic2604sup/spark:3.5.6-sup  id=sha256:381e6cb52a96aab9ea61f118e0173aa34b709c3d5b6857a9787d8edc4fe5841b  repodigest=dsic2604sup/spark@sha256:381e6cb52a96aab9ea61f118e0173aa34b709c3d5b6857a9787d8edc4fe5841b
+apache/spark:3.5.6-scala2.12-java17-python3-ubuntu  id=sha256:702d82ecea50c6f8344d3df753ba26f05ffd9d1d052e180fed9c3d6c04f77730  repodigest=apache/spark@sha256:702d82ecea50c6f8344d3df753ba26f05ffd9d1d052e180fed9c3d6c04f77730
+python:3.11-slim  id=sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535  repodigest=python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535
+minio --version: minio version RELEASE.2025-04-22T22-12-26Z (commit-id=0d7408fc9969caf07de6a8c3a84f9fbb10a6739e)
+minio binary sha256: b8f3ba2fe46a637f962cfc5c2232b56590924fee94e3388bc0ead60a281204cb  /out/minio
+
+### batas kontainer (diamati)
+dsic2604sup-trino-1 cpuset=1-3 nanocpus=3000000000 mem=8589934592 memswap=8589934592
+dsic2604sup-minio-1 cpuset=0 nanocpus=1000000000 mem=3221225472 memswap=3221225472
+dsic2604sup-iceberg-rest-1 cpuset=0 nanocpus=1000000000 mem=1073741824 memswap=1073741824
+
+### Trino efektif
+nproc=3
+openjdk version "24.0.1" 2025-04-15
+-XX:InitialHeapSize=6878658560
+-XX:MaxHeapSize=6878658560
+-XX:SoftMaxHeapSize=6878658560
+-XX:+UseG1GC
+#single node install config
+coordinator=true
+node-scheduler.include-coordinator=true
+http-server.http.port=8080
+discovery.uri=http://localhost:8080
+catalog.management=${ENV:CATALOG_MANAGEMENT}
+---
+-server
+-agentpath:/usr/lib/trino/bin/libjvmkill.so
+-XX:InitialRAMPercentage=80
+-XX:MaxRAMPercentage=80
+-XX:G1HeapRegionSize=32M
+-XX:+ExplicitGCInvokesConcurrent
+-XX:+HeapDumpOnOutOfMemoryError
+-XX:+ExitOnOutOfMemoryError
+-XX:-OmitStackTraceInFastThrow
+-XX:ReservedCodeCacheSize=256M
+-XX:PerMethodRecompilationCutoff=10000
+-XX:PerBytecodeRecompilationCutoff=10000
+-Djdk.attach.allowAttachSelf=true
+-Djdk.nio.maxCachedBufferSize=2000000
+-Dfile.encoding=UTF-8
+-XX:+EnableDynamicAgentLoading
+task_concurrency	2	2	integer	Default number of local parallel jobs per worker
+task_max_writer_count	4	4	integer	Maximum number of local parallel table writers per task when either task writer scaling or preferred partitioning is used
+task_min_writer_count	1	1	integer	Minimum number of local parallel table writers per task when preferred partitioning and task writer scaling are not used
+task_retry_attempts_per_task	4	4	integer	Maximum number of task retry attempts per single task
+task_scale_writers_enabled	true	true	boolean	Scale the number of concurrent table writers per task based on throughput
+task_share_index_loading	false	false	boolean	Share index join lookups and caching within a task
+319ef34de227	476	true	active
+# Trino Iceberg connector.
+#
+# PENTING: iceberg.catalog.type=hadoop TIDAK didukung oleh Trino.
+# Nilai yang sah: hive_metastore | glue | jdbc | rest | nessie | snowflake.
+# Desain ini memakai REST catalog karena Spark (writer layout) dan Trino
+# (reader benchmark) harus melihat metadata tabel yang sama persis.
+connector.name=iceberg
+iceberg.catalog.type=rest
+iceberg.rest-catalog.uri=${ENV:ICEBERG_CATALOG_URI}
+iceberg.rest-catalog.warehouse=${ENV:ICEBERG_WAREHOUSE}
+
+fs.native-s3.enabled=true
+s3.endpoint=${ENV:MINIO_ENDPOINT}
+s3.region=us-east-1
+s3.path-style-access=true
+
+# Jangan aktifkan caching apa pun selama main benchmark tanpa mencatatnya
+# sebagai bagian dari environment freeze (G7).
+
+# Diperlukan untuk re-register tabel Iceberg ke catalog REST setelah container
+# restart (catalog REST bersifat in-memory, data fisik tetap ada di MinIO).
+iceberg.register-table-procedure.enabled=true
+
+### Spark (citra layout)
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.6
+Using Scala version 2.12.18, OpenJDK 64-Bit Server VM, 17.0.15
+Python 3.10.12
+boto3==1.35.99
+pyarrow==17.0.0
+PyYAML==6.0.2
+requests==2.32.3
+
+### klien
+Python 3.11.18
+boto3==1.35.99
+botocore==1.35.99
+certifi==2026.11.20
+charset-normalizer==3.5.2
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.68.0
+idna==3.20
+iniconfig==2.3.1
+jmespath==1.1.0
+kiwisolver==1.5.1
+matplotlib==3.9.2
+numpy==1.26.4
+packaging==26.3
+pandas==2.2.3
+patsy==1.0.3
+pillow==13.0.0
+pluggy==1.7.0
+psutil==6.1.0
+pyarrow==17.0.0
+pyparsing==3.3.3
+pytest==8.3.4
+python-dateutil==2.9.0.post0
+pytz==2026.6
+PyYAML==6.0.2
+requests==2.32.3
+s3transfer==0.10.4
+scipy==1.13.1
+six==1.17.0
+statsmodels==0.14.4
+trino==0.331.0
+tzdata==2026.6
+tzlocal==5.4.5
+urllib3==2.8.0
+
+### kunci dan lab lain
+bebas
+dsic2604sup-trino-1 trinodb/trino:476 Up 43 seconds (healthy)
+dsic2604sup-iceberg-rest-1 apache/iceberg-rest-fixture:1.9.1 Up 2 minutes (healthy)
+dsic2604sup-minio-1 dsic2604sup/minio:RELEASE.2025-04-22T22-12-26Z Up 2 minutes (healthy)

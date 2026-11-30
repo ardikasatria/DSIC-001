@@ -1,0 +1,12 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# T7 matriks utama (Bagian 3.8.2, DL-20): 4 ukuran x 6 band x Q1-Q3 = 72 kondisi,
+# 2 blok pemanasan + 30 blok terukur = 2.304 eksekusi; seed blok ke-b = 42 + b.
+run_id: T7-main
+bands_file: results-sup/T5/bands_ais_pos.yaml
+tables: {"8": ais_pos_08, "16": ais_pos_16, "32": ais_pos_32, "64": ais_pos_64}
+queries: [Q1, Q2, Q3]
+bands: [S1, S2, S3, S4, S5, S6]
+warmup_blocks: 2
+measured_blocks: 30
+seed_base: 42
+output: results-sup/T7/runs.jsonl

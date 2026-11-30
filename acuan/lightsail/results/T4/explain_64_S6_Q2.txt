@@ -1,0 +1,57 @@
+Trino version: 476
+Queued: 3.19ms, Analysis: 20.30ms, Planning: 36.53ms, Execution: 871.72ms
+Fragment 1 [SINGLE]
+    CPU: 6.25ms, Scheduled: 11.17ms, Blocked 2.32s (Input: 701.66ms, Output: 0.00ns), Input: 40 rows (960B); per task: avg.: 40.00 std.dev.: 0.00, Output: 1 row (18B)
+    Peak Memory: 272B, Tasks count: 1; per task: max: 674B
+    Output layout: [expr, expr_0]
+    Output partitioning: SINGLE []
+    Project[]
+    │   Layout: [expr:double, expr_0:double]
+    │   Estimates: {rows: 1 (18B), cpu: 18, memory: 0B, network: 0B}
+    │   CPU: 0.00ns (0.00%), Scheduled: 0.00ns (0.00%), Blocked: 0.00ns (0.00%), Output: 1 row (18B)
+    │   Input avg.: 0.50 rows, Input std.dev.: 100.00%
+    │   expr := CAST(avg AS double)
+    │   expr_0 := CAST(max AS double)
+    └─ LocalExchange[partitioning = ROUND_ROBIN]
+       │   Layout: [avg:real, max:real]
+       │   Estimates: {rows: 1 (10B), cpu: 10, memory: 0B, network: 0B}
+       │   CPU: 0.00ns (0.00%), Scheduled: 0.00ns (0.00%), Blocked: 0.00ns (0.00%), Output: 1 row (10B)
+       │   Input avg.: 1.00 rows, Input std.dev.: 0.00%
+       └─ Aggregate[type = FINAL]
+          │   Layout: [avg:real, max:real]
+          │   Estimates: {rows: 1 (10B), cpu: 542.66M, memory: 10B, network: 0B}
+          │   CPU: 1.00ms (0.11%), Scheduled: 1.00ms (0.03%), Blocked: 0.00ns (0.00%), Output: 1 row (10B)
+          │   Input avg.: 40.00 rows, Input std.dev.: 0.00%
+          │   avg := avg(avg_1)
+          │   max := max(max_2)
+          └─ LocalExchange[partitioning = SINGLE]
+             │   Layout: [avg_1:row(bigint, double), max_2:real]
+             │   Estimates: {rows: 9483639 (542.66MB), cpu: 0, memory: 0B, network: 0B}
+             │   CPU: 1.00ms (0.11%), Scheduled: 3.00ms (0.08%), Blocked: 229.00ms (24.60%), Output: 40 rows (960B)
+             │   Input avg.: 20.00 rows, Input std.dev.: 30.00%
+             └─ RemoteSource[sourceFragmentIds = [2]]
+                    Layout: [avg_1:row(bigint, double), max_2:real]
+                    CPU: 2.00ms (0.22%), Scheduled: 5.00ms (0.14%), Blocked: 702.00ms (75.40%), Output: 40 rows (960B)
+                    Input avg.: 20.00 rows, Input std.dev.: 30.00%
+
+Fragment 2 [SOURCE]
+    CPU: 892.15ms, Scheduled: 3.63s, Blocked 0.00ns (Input: 0.00ns, Output: 0.00ns), Input: 11941700 rows (193.41MB); per task: avg.: 11941700.00 std.dev.: 0.00, Output: 40 rows (960B)
+    Peak Memory: 544B, Tasks count: 1; per task: max: 12.21MB
+    Output layout: [avg_1, max_2]
+    Output partitioning: SINGLE []
+    Aggregate[type = PARTIAL]
+    │   Layout: [avg_1:row(bigint, double), max_2:real]
+    │   Estimates: {rows: 9483639 (542.66MB), cpu: ?, memory: ?, network: ?}
+    │   CPU: 134.00ms (14.99%), Scheduled: 386.00ms (10.62%), Blocked: 0.00ns (0.00%), Output: 40 rows (960B)
+    │   Input avg.: 237677.80 rows, Input std.dev.: 59.79%
+    │   avg_1 := avg(speedoverground)
+    │   max_2 := max(speedoverground)
+    └─ ScanFilterProject[table = iceberg:dsic2604.ais_pos_64$data@2154539093326563494, filterPredicate = (date BETWEEN timestamp(6) with time zone '2023-07-07 00:00:00.000000 UTC' AND timestamp(6) with time zone '2023-08-20 09:17:57.000000 UTC')]
+           Layout: [speedoverground:real]
+           Estimates: {rows: 11941700 (56.81MB), cpu: 204.86M, memory: 0B, network: 0B}/{rows: 9483639 (45.11MB), cpu: 204.86M, memory: 0B, network: 0B}/{rows: 9483639 (45.11MB), cpu: 45.11M, memory: 0B, network: 0B}
+           CPU: 756.00ms (84.56%), Scheduled: 3.24s (89.13%), Blocked: 0.00ns (0.00%), Output: 9507112 rows (45.33MB)
+           Input avg.: 298542.50 rows, Input std.dev.: 31.43%
+           speedoverground := 10:SpeedOverGround:real
+           date := 1:Date:timestamp(6) with time zone
+           Input: 11941700 rows (193.41MB), Filtered: 20.39%, Physical input: 65.64MB, Physical input time: 1.22s, Splits: 40, Splits generation wait time: 9.92ms
+

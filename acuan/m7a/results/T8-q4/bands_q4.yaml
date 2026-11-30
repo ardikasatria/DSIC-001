@@ -1,0 +1,155 @@
+meta:
+  unique_mmsi: 25130
+  seed: 42
+  created_utc: '2026-11-23T14:51:51.598513+00:00'
+bands:
+  M01:
+    mmsi: 311001046
+    rows_for_mmsi: 569
+  M02:
+    mmsi: 227478010
+    rows_for_mmsi: 291
+  M03:
+    mmsi: 211102050
+    rows_for_mmsi: 110
+  M04:
+    mmsi: 636018753
+    rows_for_mmsi: 466
+  M05:
+    mmsi: 232034694
+    rows_for_mmsi: 39
+  M06:
+    mmsi: 232021357
+    rows_for_mmsi: 1676
+  M07:
+    mmsi: 232012426
+    rows_for_mmsi: 5068
+  M08:
+    mmsi: 227796680
+    rows_for_mmsi: 448
+  M09:
+    mmsi: 636016683
+    rows_for_mmsi: 1048
+  M10:
+    mmsi: 227374180
+    rows_for_mmsi: 450
+  M11:
+    mmsi: 377442000
+    rows_for_mmsi: 805
+  M12:
+    mmsi: 636018346
+    rows_for_mmsi: 406
+  M13:
+    mmsi: 244453037
+    rows_for_mmsi: 2
+  M14:
+    mmsi: 227225070
+    rows_for_mmsi: 2414
+  M15:
+    mmsi: 255803590
+    rows_for_mmsi: 614
+  M16:
+    mmsi: 235074487
+    rows_for_mmsi: 14
+  M17:
+    mmsi: 211456820
+    rows_for_mmsi: 327
+  M18:
+    mmsi: 211330810
+    rows_for_mmsi: 1638
+  M19:
+    mmsi: 227300110
+    rows_for_mmsi: 1338
+  M20:
+    mmsi: 232010105
+    rows_for_mmsi: 973
+  M21:
+    mmsi: 232016386
+    rows_for_mmsi: 970
+  M22:
+    mmsi: 235115971
+    rows_for_mmsi: 24
+  M23:
+    mmsi: 256886860
+    rows_for_mmsi: 1
+  M24:
+    mmsi: 211190800
+    rows_for_mmsi: 426
+  M25:
+    mmsi: 244860535
+    rows_for_mmsi: 1256
+  M26:
+    mmsi: 232000852
+    rows_for_mmsi: 11
+  M27:
+    mmsi: 538010691
+    rows_for_mmsi: 31
+  M28:
+    mmsi: 319221200
+    rows_for_mmsi: 285
+  M29:
+    mmsi: 538007359
+    rows_for_mmsi: 315
+  M30:
+    mmsi: 244453018
+    rows_for_mmsi: 1
+  M31:
+    mmsi: 235072882
+    rows_for_mmsi: 519
+  M32:
+    mmsi: 232011085
+    rows_for_mmsi: 14
+  M33:
+    mmsi: 235090259
+    rows_for_mmsi: 569
+  M34:
+    mmsi: 255739000
+    rows_for_mmsi: 367
+  M35:
+    mmsi: 232036182
+    rows_for_mmsi: 161
+  M36:
+    mmsi: 205329070
+    rows_for_mmsi: 57
+  M37:
+    mmsi: 636092930
+    rows_for_mmsi: 467
+  M38:
+    mmsi: 227987370
+    rows_for_mmsi: 13
+  M39:
+    mmsi: 538006132
+    rows_for_mmsi: 149
+  M40:
+    mmsi: 235075067
+    rows_for_mmsi: 182
+  M41:
+    mmsi: 235011102
+    rows_for_mmsi: 262
+  M42:
+    mmsi: 232036067
+    rows_for_mmsi: 7944
+  M43:
+    mmsi: 227948160
+    rows_for_mmsi: 117
+  M44:
+    mmsi: 232008658
+    rows_for_mmsi: 6
+  M45:
+    mmsi: 974129033
+    rows_for_mmsi: 8
+  M46:
+    mmsi: 235009337
+    rows_for_mmsi: 168
+  M47:
+    mmsi: 227371040
+    rows_for_mmsi: 94
+  M48:
+    mmsi: 227288110
+    rows_for_mmsi: 15
+  M49:
+    mmsi: 235037716
+    rows_for_mmsi: 12
+  M50:
+    mmsi: 227320770
+    rows_for_mmsi: 19

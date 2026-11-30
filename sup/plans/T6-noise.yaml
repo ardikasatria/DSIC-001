@@ -1,0 +1,12 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# T6 ambang derau (DL-11, Bagian 3.8.3): Q2, varian 32 MiB, band S3, metrik elapsed_ms.
+# 50 ulangan terukur (protokol: >= 30), dibekukan sebelum dijalankan.
+run_id: T6-noise
+bands_file: results-sup/T5/bands_ais_pos.yaml
+tables: {"32": ais_pos_32}
+queries: [Q2]
+bands: [S3]
+warmup_blocks: 2
+measured_blocks: 50
+seed_base: 6000
+output: results-sup/T6/runs.jsonl

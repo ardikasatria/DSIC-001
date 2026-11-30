@@ -1,0 +1,42 @@
+2026-11-23 14:50:19,369 [INFO] audit_layouts: ============================================================
+2026-11-23 14:50:19,369 [INFO] audit_layouts: DSIC-2604 H6: Audit Layout Variants
+2026-11-23 14:50:19,369 [INFO] audit_layouts: ============================================================
+2026-11-23 14:50:19,480 [INFO] audit_layouts: Downloading files from s3://dsic2604/warehouse/dsic2604/ais_pos_08/data/ ...
+2026-11-23 14:50:22,216 [INFO] audit_layouts:   Downloaded 52 parquet files for 8 MiB variant
+2026-11-23 14:50:22,224 [INFO] audit_layouts:     8 MiB: 52 files, median=8.14 MiB, rows=19,014,229, rg_median=6.63 MiB
+2026-11-23 14:50:22,224 [INFO] audit_layouts:   id_chunk type: list<element: string> (preserved=True)
+2026-11-23 14:50:22,224 [INFO] audit_layouts: Downloading files from s3://dsic2604/warehouse/dsic2604/ais_pos_16/data/ ...
+2026-11-23 14:50:25,576 [INFO] audit_layouts:   Downloaded 28 parquet files for 16 MiB variant
+2026-11-23 14:50:25,581 [INFO] audit_layouts:    16 MiB: 28 files, median=15.29 MiB, rows=19,014,229, rg_median=6.65 MiB
+2026-11-23 14:50:25,582 [INFO] audit_layouts:   id_chunk type: list<element: string> (preserved=True)
+2026-11-23 14:50:25,582 [INFO] audit_layouts: Downloading files from s3://dsic2604/warehouse/dsic2604/ais_pos_32/data/ ...
+2026-11-23 14:50:28,948 [INFO] audit_layouts:   Downloaded 15 parquet files for 32 MiB variant
+2026-11-23 14:50:28,951 [INFO] audit_layouts:    32 MiB: 15 files, median=28.17 MiB, rows=19,014,229, rg_median=7.64 MiB
+2026-11-23 14:50:28,951 [INFO] audit_layouts:   id_chunk type: list<element: string> (preserved=True)
+2026-11-23 14:50:28,951 [INFO] audit_layouts: Downloading files from s3://dsic2604/warehouse/dsic2604/ais_pos_64/data/ ...
+2026-11-23 14:50:32,337 [INFO] audit_layouts:   Downloaded 8 parquet files for 64 MiB variant
+2026-11-23 14:50:32,340 [INFO] audit_layouts:    64 MiB: 8 files, median=53.43 MiB, rows=19,014,229, rg_median=7.70 MiB
+2026-11-23 14:50:32,340 [INFO] audit_layouts:   id_chunk type: list<element: string> (preserved=True)
+2026-11-23 14:50:32,672 [INFO] audit_layouts: 
+2026-11-23 14:50:32,672 [INFO] audit_layouts: Gate G2 (Layout Completeness): PASSED (4/4 variants)
+2026-11-23 14:50:32,672 [INFO] audit_layouts:   ✓ 8 vs 16 MiB: separated (ratio=1.88)
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   ✓ 16 vs 32 MiB: separated (ratio=1.84)
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   ✓ 32 vs 64 MiB: separated (ratio=1.90)
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Gate G3 (IQR Separation): PASSED
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Gate G3 (Feasibility): file_count=8, feasible=True, preferred=False
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Gate G4 (Row-group Control): PASSED (spread=0.1607)
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   8 MiB: rg_median = 6.63 MiB
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   16 MiB: rg_median = 6.65 MiB
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   32 MiB: rg_median = 7.64 MiB
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   64 MiB: rg_median = 7.70 MiB
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   ✓ id_chunk nested type preserved across all variants
+2026-11-23 14:50:32,673 [INFO] audit_layouts: 
+2026-11-23 14:50:32,673 [INFO] audit_layouts: ============================================================
+2026-11-23 14:50:32,673 [INFO] audit_layouts: OVERALL: ALL GATES PASSED ✅
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   G2 (Completeness): PASSED
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   G3 (Separation):   PASSED
+2026-11-23 14:50:32,673 [INFO] audit_layouts:   G4 (Row-group):    PASSED
+2026-11-23 14:50:32,673 [INFO] audit_layouts: ============================================================
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Layout manifest saved to /w/data/manifests/layout_manifest.csv
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Updated write cost manifest: /w/data/manifests/write_cost_manifest.csv
+2026-11-23 14:50:32,673 [INFO] audit_layouts: Audit report saved to /w/data/manifests/gate_g2g3g4_audit_report.json

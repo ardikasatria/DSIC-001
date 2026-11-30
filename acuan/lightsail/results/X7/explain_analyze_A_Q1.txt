@@ -1,0 +1,87 @@
+Trino version: 476
+Queued: 3.00ms, Analysis: 60.46ms, Planning: 138.90ms, Execution: 4.77s
+Fragment 1 [SINGLE]
+    CPU: 7.76ms, Scheduled: 8.94ms, Blocked 12.46s (Input: 8.19s, Output: 0.00ns), Input: 7 rows (63B); per task: avg.: 7.00 std.dev.: 0.00, Output: 1 row (9B)
+    Peak Memory: 216B, Tasks count: 1; per task: max: 292B
+    Output buffer active time: 52.93ms, buffer utilization distribution (%): {p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+    Task output distribution: {count=1.00, p01=9B, p05=9B, p10=9B, p25=9B, p50=9B, p75=9B, p90=9B, p95=9B, p99=9B, max=9B}
+    Task input distribution: {count=1.00, p01=63B, p05=63B, p10=63B, p25=63B, p50=63B, p75=63B, p90=63B, p95=63B, p99=63B, max=63B}
+    Output layout: [count]
+    Output partitioning: SINGLE []
+    Aggregate[type = FINAL]
+    │   Layout: [count:bigint]
+    │   Estimates: {rows: 1 (9B), cpu: 16.93k, memory: 9B, network: 0B}
+    │   CPU: 3.00ms (0.04%), Scheduled: 4.00ms (0.02%), Blocked: 0.00ns (0.00%), Output: 1 row (9B)
+    │   metrics:
+    │     'Accumulator update CPU time' = {duration=990.33us}
+    │     'CPU time distribution (s)' = {count=1, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+    │     'Group by hash update CPU time' = {duration=0.00ns}
+    │     'Input rows distribution' = {count=1, p01=7.00, p05=7.00, p10=7.00, p25=7.00, p50=7.00, p75=7.00, p90=7.00, p95=7.00, p99=7.00, min=7.00, max=7.00}
+    │     'Input rows processed without partial aggregation enabled' = LongCount{total=0}
+    │     'Scheduled time distribution (s)' = {count=1, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+    │   Input avg.: 7.00 rows, Input std.dev.: 0.00%
+    │   count := count(count_0)
+    └─ LocalExchange[partitioning = SINGLE]
+       │   Layout: [count_0:bigint]
+       │   Estimates: {rows: 1926 (16.93kB), cpu: 0, memory: 0B, network: 0B}
+       │   CPU: 1.00ms (0.01%), Scheduled: 1.00ms (0.00%), Blocked: 4.21s (33.95%), Output: 7 rows (63B)
+       │   metrics:
+       │     'CPU time distribution (s)' = {count=2, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+       │     'Input rows distribution' = {count=2, p01=3.00, p05=3.00, p10=3.00, p25=3.00, p50=4.00, p75=4.00, p90=4.00, p95=4.00, p99=4.00, min=3.00, max=4.00}
+       │     'Scheduled time distribution (s)' = {count=2, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+       │   Input avg.: 3.50 rows, Input std.dev.: 14.29%
+       └─ RemoteSource[sourceFragmentIds = [2]]
+              Layout: [count_0:bigint]
+              CPU: 1.00ms (0.01%), Scheduled: 2.00ms (0.01%), Blocked: 8.19s (66.05%), Output: 7 rows (63B)
+              metrics:
+                'Blocked time distribution (s)' = {count=2, p01=4.05, p05=4.05, p10=4.05, p25=4.05, p50=4.14, p75=4.14, p90=4.14, p95=4.14, p99=4.14, min=4.05, max=4.14}
+                'CPU time distribution (s)' = {count=2, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+                'Input rows distribution' = {count=2, p01=3.00, p05=3.00, p10=3.00, p25=3.00, p50=4.00, p75=4.00, p90=4.00, p95=4.00, p99=4.00, min=3.00, max=4.00}
+                'Scheduled time distribution (s)' = {count=2, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+              Input avg.: 3.50 rows, Input std.dev.: 14.29%
+
+Fragment 2 [SOURCE]
+    CPU: 6.75s, Scheduled: 22.83s, Blocked 0.00ns (Input: 0.00ns, Output: 0.00ns), Input: 2379760 rows (29.50MB); per task: avg.: 2379760.00 std.dev.: 0.00, Output: 7 rows (63B)
+    Peak Memory: 19.70MB, Tasks count: 1; per task: max: 19.70MB
+    Output buffer active time: 1.10s, buffer utilization distribution (%): {p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+    Task output distribution: {count=1.00, p01=63B, p05=63B, p10=63B, p25=63B, p50=63B, p75=63B, p90=63B, p95=63B, p99=63B, max=63B}
+    Task input distribution: {count=1.00, p01=29.50MB, p05=29.50MB, p10=29.50MB, p25=29.50MB, p50=29.50MB, p75=29.50MB, p90=29.50MB, p95=29.50MB, p99=29.50MB, max=29.50MB}
+    Output layout: [count_0]
+    Output partitioning: SINGLE []
+    Aggregate[type = PARTIAL]
+    │   Layout: [count_0:bigint]
+    │   Estimates: {rows: 1926 (16.93kB), cpu: ?, memory: ?, network: ?}
+    │   CPU: 8.00ms (0.12%), Scheduled: 25.00ms (0.11%), Blocked: 0.00ns (0.00%), Output: 7 rows (63B)
+    │   metrics:
+    │     'Accumulator update CPU time' = {duration=4.00ms}
+    │     'CPU time distribution (s)' = {count=7, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.00, p95=0.00, p99=0.00, min=0.00, max=0.00}
+    │     'Group by hash update CPU time' = {duration=0.00ns}
+    │     'Input rows distribution' = {count=7, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=1901.00, p95=1901.00, p99=1901.00, min=0.00, max=1901.00}
+    │     'Input rows processed without partial aggregation enabled' = LongCount{total=0}
+    │     'Scheduled time distribution (s)' = {count=7, p01=0.00, p05=0.00, p10=0.00, p25=0.00, p50=0.00, p75=0.00, p90=0.01, p95=0.01, p99=0.01, min=0.00, max=0.01}
+    │   Input avg.: 271.57 rows, Input std.dev.: 244.95%
+    │   count_0 := count(*)
+    └─ ScanFilterProject[table = iceberg:dsic2604.ais_pos_64$data@2154539093326563494, filterPredicate = (date BETWEEN timestamp(6) with time zone '2023-07-07 00:00:00.000000 UTC' AND timestamp(6) with time zone '2023-07-07 00:13:50.000000 UTC')]
+           Layout: []
+           Estimates: {rows: 2379760 (0B), cpu: 29.50M, memory: 0B, network: 0B}/{rows: 1926 (0B), cpu: 29.50M, memory: 0B, network: 0B}/{rows: 1926 (0B), cpu: 0, memory: 0B, network: 0B}
+           CPU: 6.74s (99.81%), Scheduled: 22.80s (99.86%), Blocked: 0.00ns (0.00%), Output: 1901 rows (0B)
+           connector metrics:
+             'ParquetReaderCompressionFormat_SNAPPY' = LongCount{total=9750322}
+           splits generation metrics:
+             'dataFileSizeBytes' = LongCount{total=54905404}
+             'dataFiles' = LongCount{total=1}
+             'dataManifests' = LongCount{total=1}
+             'deleteFileSizeBytes' = LongCount{total=0}
+             'deleteManifests' = LongCount{total=0}
+             'equalityDeleteFiles' = LongCount{total=0}
+             'positionalDeleteFiles' = LongCount{total=0}
+             'scanPlanningDuration' = {duration=80.00ms}
+           metrics:
+             'CPU time distribution (s)' = {count=7, p01=0.74, p05=0.74, p10=0.74, p25=0.79, p50=0.85, p75=1.24, p90=1.37, p95=1.37, p99=1.37, min=0.74, max=1.37}
+             'Filter CPU time' = {duration=3.26s}
+             'Input rows distribution' = {count=7, p01=252035.00, p05=252035.00, p10=252035.00, p25=252222.00, p50=330467.00, p75=455220.00, p90=457548.00, p95=457548.00, p99=457548.00, min=252035.00, max=457548.00}
+             'Scheduled time distribution (s)' = {count=7, p01=2.57, p05=2.57, p10=2.57, p25=2.73, p50=2.93, p75=3.90, p90=3.97, p95=3.97, p99=3.97, min=2.57, max=3.97}
+           Input avg.: 339965.71 rows, Input std.dev.: 25.33%
+           date := 1:Date:timestamp(6) with time zone
+           Input: 2379760 rows (29.50MB), Filtered: 99.92%, Physical input: 14.74MB, Physical input time: 463.34ms, Splits: 7, Splits generation wait time: 87.27ms
+

@@ -1,0 +1,25 @@
+{
+ "generated_utc": "2026-11-22T15:11:41.386012+00:00",
+ "rows_total": 1728,
+ "measured": 1440,
+ "finished": 1440,
+ "failed": 0,
+ "missing_telemetry_rows": 0,
+ "result_equivalence_conditions_with_1_hash": 18,
+ "result_equivalence_conditions": 18,
+ "result_equivalence_mismatch": [],
+ "steal_fraction_of_host_jiffies": 0.006909970813480679,
+ "study_commits": [
+  "20135d9"
+ ],
+ "physical_rows_64MiB_S1_Q2": {
+  "64": 2379760.0,
+  "64n": 457548.0
+ },
+ "rows_per_64MiB_file_avg": 2376778.625,
+ "rowgroup_pruning_active_ntz": true,
+ "rowgroup_pruning_active_tz": false,
+ "tau_noise": 0.3133960897900074,
+ "crossover_ntz_count": 0,
+ "crossover_tz_x1_count": 0
+}

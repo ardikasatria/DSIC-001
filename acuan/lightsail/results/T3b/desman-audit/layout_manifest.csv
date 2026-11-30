@@ -1,0 +1,5 @@
+variant,target_file_size_mib,actual_file_count,median_file_size_mib,iqr_file_size_mib,min_file_size_mib,max_file_size_mib,cv_file_size,row_group_target_mib,median_row_group_mib,row_count,checksum,compression,row_order,partitioning
+08mib,8,52,8.14,1.24,6.63,10.15,0.0968,8,6.64,19014229,rowcount:19014229,snappy,date_clustered_fixed,unpartitioned
+16mib,16,28,15.13,1.62,13.27,17.36,0.0686,8,6.65,19014229,rowcount:19014229,snappy,date_clustered_fixed,unpartitioned
+32mib,32,15,28.23,1.75,25.54,34.57,0.0735,8,7.29,19014229,rowcount:19014229,snappy,date_clustered_fixed,unpartitioned
+64mib,64,8,53.22,3.05,49.37,55.42,0.0411,8,6.74,19014229,rowcount:19014229,snappy,date_clustered_fixed,unpartitioned

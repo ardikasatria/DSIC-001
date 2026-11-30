@@ -1,0 +1,17 @@
+run_id=XA-x6b
+mode=client
+cmd=sup/xa_analysis.py x6 X6b
+study_commit=597b858
+start_utc=2026-11-23T16:12:18Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=XA-x6b pid=93163 user=ardika mulai=2026-11-23T16:12:18Z
+--- docker ps
+dsic2604sup-iceberg-rest-1 Up 18 minutes (healthy)
+dsic2604sup-minio-1 Up 18 minutes (healthy)
+--- uptime
+ 16:12:18 up  1:55,  1 user,  load average: 5.08, 5.39, 3.97
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T16:12:19Z

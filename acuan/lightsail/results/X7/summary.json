@@ -1,0 +1,351 @@
+{
+ "generated_utc": "2026-11-23T00:27:17.416810+00:00",
+ "rows": [
+  {
+   "kondisi": "A",
+   "table": "ais_pos_64",
+   "query": "Q1",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2379760,
+    2379760,
+    2379760
+   ],
+   "result_sha256": [
+    "e7123ab86a932e5050f4e1ee6244c4bd86416da1412f57f9a4a850e73c5a331b"
+   ],
+   "elapsed_ms": [
+    759.82,
+    491.25,
+    402.48
+   ],
+   "fraction_of_64MiB_file": [
+    1.0012543763935946,
+    1.0012543763935946,
+    1.0012543763935946
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "A",
+   "table": "ais_pos_64",
+   "query": "Q2",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2379760,
+    2379760,
+    2379760
+   ],
+   "result_sha256": [
+    "baf5bf958ac0636da95f20a57772e4fa2515b85580021dd2edf265b5b96e1331"
+   ],
+   "elapsed_ms": [
+    434.36,
+    433.99,
+    420.25
+   ],
+   "fraction_of_64MiB_file": [
+    1.0012543763935946,
+    1.0012543763935946,
+    1.0012543763935946
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "B",
+   "table": "ais_pos_64",
+   "query": "Q1",
+   "zoned_literal": true,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2379760,
+    2379760,
+    2379760
+   ],
+   "result_sha256": [
+    "e7123ab86a932e5050f4e1ee6244c4bd86416da1412f57f9a4a850e73c5a331b"
+   ],
+   "elapsed_ms": [
+    366.89,
+    374.46,
+    350.09
+   ],
+   "fraction_of_64MiB_file": [
+    1.0012543763935946,
+    1.0012543763935946,
+    1.0012543763935946
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "B",
+   "table": "ais_pos_64",
+   "query": "Q2",
+   "zoned_literal": true,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2379760,
+    2379760,
+    2379760
+   ],
+   "result_sha256": [
+    "baf5bf958ac0636da95f20a57772e4fa2515b85580021dd2edf265b5b96e1331"
+   ],
+   "elapsed_ms": [
+    568.66,
+    442.79,
+    369.9
+   ],
+   "fraction_of_64MiB_file": [
+    1.0012543763935946,
+    1.0012543763935946,
+    1.0012543763935946
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "D",
+   "table": "ais_pos_64_ntz",
+   "query": "Q1",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    457548,
+    457548,
+    457548
+   ],
+   "result_sha256": [
+    "e7123ab86a932e5050f4e1ee6244c4bd86416da1412f57f9a4a850e73c5a331b"
+   ],
+   "elapsed_ms": [
+    306.3,
+    316.38,
+    341.49
+   ],
+   "fraction_of_64MiB_file": [
+    0.19250762152911907,
+    0.19250762152911907,
+    0.19250762152911907
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "D",
+   "table": "ais_pos_64_ntz",
+   "query": "Q2",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": false,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    457548,
+    457548,
+    457548
+   ],
+   "result_sha256": [
+    "baf5bf958ac0636da95f20a57772e4fa2515b85580021dd2edf265b5b96e1331"
+   ],
+   "elapsed_ms": [
+    260.44,
+    259.62,
+    207.9
+   ],
+   "fraction_of_64MiB_file": [
+    0.19250762152911907,
+    0.19250762152911907,
+    0.19250762152911907
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "false",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "E",
+   "table": "ais_pos_64_ntz",
+   "query": "Q1",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": true,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2363667,
+    2363667,
+    2363667
+   ],
+   "result_sha256": [
+    "e7123ab86a932e5050f4e1ee6244c4bd86416da1412f57f9a4a850e73c5a331b"
+   ],
+   "elapsed_ms": [
+    217.56,
+    237.6,
+    219.65
+   ],
+   "fraction_of_64MiB_file": [
+    0.9944834471069008,
+    0.9944834471069008,
+    0.9944834471069008
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "true",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  },
+  {
+   "kondisi": "E",
+   "table": "ais_pos_64_ntz",
+   "query": "Q2",
+   "zoned_literal": false,
+   "parquet_ignore_statistics": true,
+   "status": [
+    "FINISHED",
+    "FINISHED",
+    "FINISHED"
+   ],
+   "physical_input_rows": [
+    2363667,
+    2363667,
+    2363667
+   ],
+   "result_sha256": [
+    "baf5bf958ac0636da95f20a57772e4fa2515b85580021dd2edf265b5b96e1331"
+   ],
+   "elapsed_ms": [
+    220.93,
+    221.35,
+    216.24
+   ],
+   "fraction_of_64MiB_file": [
+    0.9944834471069008,
+    0.9944834471069008,
+    0.9944834471069008
+   ],
+   "session_check": [
+    [
+     "iceberg.parquet_ignore_statistics",
+     "true",
+     "false",
+     "boolean",
+     "Ignore statistics from Parquet to allow querying files with corrupted or incorrect statistics"
+    ]
+   ]
+  }
+ ],
+ "criteria": {
+  "Q1": {
+   "A_pruning": false,
+   "B_pruning": false,
+   "D_pruning": true,
+   "E_pruning": false,
+   "C1_consistent_with_code": true,
+   "C2_consistent_with_code": true
+  },
+  "Q2": {
+   "A_pruning": false,
+   "B_pruning": false,
+   "D_pruning": true,
+   "E_pruning": false,
+   "C1_consistent_with_code": true,
+   "C2_consistent_with_code": true
+  }
+ },
+ "result_hashes_per_query": {
+  "Q1": [
+   "e7123ab86a932e5050f4e1ee6244c4bd86416da1412f57f9a4a850e73c5a331b"
+  ],
+  "Q2": [
+   "baf5bf958ac0636da95f20a57772e4fa2515b85580021dd2edf265b5b96e1331"
+  ]
+ },
+ "study_commit": "ea57e3f",
+ "profile": "lightsail-t3.xlarge|trino476-cpuset1-3-cpus3-mem8g|minio-cpu0-mem3g|DL-19",
+ "config_sha256": {
+  "configs/queries.yaml": "f9adffef090deed99430e24cbc63bdf676c0c86a640cf81031f739fb54f36c66",
+  "infra/trino/catalog/iceberg.properties": "fe20eeb09df0480badbb8cf5a3e80e502caebfa2457c4972c7dd566c083ceb40",
+  "sup/docker/compose.yaml": "9d0e004f99ba79f1de6be806c7b6ba3a94802954354c93cc559f15869d6e0ef8",
+  "sup/lib.py": "de75805b3e2e9c226abdc2985d3b80610ac500591bc56eb395a7e7b4c9c19aee"
+ }
+}

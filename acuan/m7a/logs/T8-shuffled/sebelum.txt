@@ -1,0 +1,18 @@
+run_id=T8-shuffled
+mode=client
+cmd=sup/bench.py sup/plans/T8-shuffled.yaml
+study_commit=09ab22c
+start_utc=2026-11-23T14:54:20Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T8-shuffled pid=38151 user=ardika mulai=2026-11-23T14:54:20Z
+--- docker ps
+dsic2604sup-trino-1 Up 4 minutes (healthy)
+dsic2604sup-iceberg-rest-1 Up 8 minutes (healthy)
+dsic2604sup-minio-1 Up 12 minutes (healthy)
+--- uptime
+ 14:54:20 up 37 min,  1 user,  load average: 7.72, 5.33, 2.79
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:55:58Z

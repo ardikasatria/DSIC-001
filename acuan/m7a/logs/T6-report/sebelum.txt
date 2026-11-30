@@ -1,0 +1,18 @@
+run_id=T6-report
+mode=client
+cmd=sup/t6_report.py
+study_commit=09ab22c
+start_utc=2026-11-23T14:52:00Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T6-report pid=32994 user=ardika mulai=2026-11-23T14:52:00Z
+--- docker ps
+dsic2604sup-trino-1 Up 2 minutes (healthy)
+dsic2604sup-iceberg-rest-1 Up 6 minutes (healthy)
+dsic2604sup-minio-1 Up 10 minutes (healthy)
+--- uptime
+ 14:52:00 up 35 min,  1 user,  load average: 7.82, 4.36, 2.13
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:52:01Z

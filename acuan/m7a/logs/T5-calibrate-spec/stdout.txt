@@ -1,0 +1,4 @@
+S1 {'target': 0.0001, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-07 00:11:59', 'matched_rows': 1355, 'total_rows': 13558007, 'measured': 9.994e-05, 'relative_error': 0.000591, 'accepted': True}
+S4 {'target': 0.05, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-11 01:45:04', 'matched_rows': 677902, 'total_rows': 13558007, 'measured': 0.05000012, 'relative_error': 2e-06, 'accepted': True}
+S6 {'target': 0.5, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-08-19 09:48:38', 'matched_rows': 6779001, 'total_rows': 13558007, 'measured': 0.49999982, 'relative_error': 0.0, 'accepted': True}
+SELESAI

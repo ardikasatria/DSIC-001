@@ -1,0 +1,143 @@
+ais_pos_08 52 8.14 19014229 6.63
+ais_pos_16 28 15.29 19014229 6.65
+ais_pos_32 15 28.17 19014229 7.64
+ais_pos_64 8 53.43 19014229 7.7
+ais_pos_08_shuffled 52 10.2 19014229 5.95
+ais_pos_32_shuffled 15 35.85 19014229 5.96
+ais_pos_64_shuffled 8 66.94 19014229 5.96
+ais_spec_08 26 8.26 13558007 4.77
+ais_spec_16 14 14.99 13558007 6.47
+ais_spec_32 7 31.06 13558007 6.47
+ais_spec_64 4 53.27 13558007 6.51
+{
+ "main": {
+  "G3_largest_feasible": {
+   "file_count": 8,
+   "minimum_required": 8,
+   "preferred": 16,
+   "feasible": true,
+   "preferred_met": false
+  },
+  "G3_adjacent_separation": [
+   {
+    "smaller_median_mib": 8.141151905059814,
+    "larger_median_mib": 15.288772583007812,
+    "median_ratio": 1.8779618365191877,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   },
+   {
+    "smaller_median_mib": 15.288772583007812,
+    "larger_median_mib": 28.165233612060547,
+    "median_ratio": 1.8422167939997904,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   },
+   {
+    "smaller_median_mib": 28.165233612060547,
+    "larger_median_mib": 53.429858684539795,
+    "median_ratio": 1.8970145755034946,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   }
+  ],
+  "G4_row_group_control": {
+   "row_group_mib_median_by_variant": {
+    "ais_pos_08": 6.632660865783691,
+    "ais_pos_16": 6.65313720703125,
+    "ais_pos_32": 7.640241622924805,
+    "ais_pos_64": 7.69839334487915
+   },
+   "relative_spread": 0.16067947700949367,
+   "controlled": true
+  },
+  "row_counts_equal": true
+ },
+ "shuffled": {
+  "G3_largest_feasible": {
+   "file_count": 8,
+   "minimum_required": 8,
+   "preferred": 16,
+   "feasible": true,
+   "preferred_met": false
+  },
+  "G3_adjacent_separation": [
+   {
+    "smaller_median_mib": 10.202508926391602,
+    "larger_median_mib": 35.851797103881836,
+    "median_ratio": 3.514017714911406,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   },
+   {
+    "smaller_median_mib": 35.851797103881836,
+    "larger_median_mib": 66.9390139579773,
+    "median_ratio": 1.867103447116449,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   }
+  ],
+  "G4_row_group_control": {
+   "row_group_mib_median_by_variant": {
+    "ais_pos_08_shuffled": 5.94990873336792,
+    "ais_pos_32_shuffled": 5.960887908935547,
+    "ais_pos_64_shuffled": 5.962663650512695
+   },
+   "relative_spread": 0.002143716436059604,
+   "controlled": true
+  },
+  "row_counts_equal": true
+ },
+ "spec": {
+  "G3_largest_feasible": {
+   "file_count": 4,
+   "minimum_required": 8,
+   "preferred": 16,
+   "feasible": false,
+   "preferred_met": false
+  },
+  "G3_adjacent_separation": [
+   {
+    "smaller_median_mib": 8.257655620574951,
+    "larger_median_mib": 14.985338687896729,
+    "median_ratio": 1.8147207120818818,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   },
+   {
+    "smaller_median_mib": 14.985338687896729,
+    "larger_median_mib": 31.059288024902344,
+    "median_ratio": 2.072645048055412,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   },
+   {
+    "smaller_median_mib": 31.059288024902344,
+    "larger_median_mib": 53.26730966567993,
+    "median_ratio": 1.715020306420801,
+    "iqr_overlap": false,
+    "range_overlap": false,
+    "separated": true
+   }
+  ],
+  "G4_row_group_control": {
+   "row_group_mib_median_by_variant": {
+    "ais_spec_08": 4.772550582885742,
+    "ais_spec_16": 6.470194339752197,
+    "ais_spec_32": 6.467900276184082,
+    "ais_spec_64": 6.513915538787842
+   },
+   "relative_spread": 0.3648709271194725,
+   "controlled": false
+  },
+  "row_counts_equal": true
+ }
+}
+SELESAI

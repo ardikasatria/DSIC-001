@@ -1,0 +1,465 @@
+{
+ "generated_utc": "2026-11-21T14:11:08.632135+00:00",
+ "rows": [
+  {
+   "variant": "08",
+   "band": "S1",
+   "query": "Q1",
+   "n_files": 52,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 8996652,
+   "physical_input": "2186439B",
+   "physical_input_positions": 357378,
+   "processed_input_positions": 357378,
+   "total_drivers_query": 5,
+   "leaf_stage_drivers": [
+    2
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141054_00381_mdytu.0",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 2
+    },
+    {
+     "stage": "20261121_141054_00381_mdytu.1",
+     "leaf": true,
+     "total_drivers": 2,
+     "completed_drivers": 2,
+     "physical_input": "2186439B",
+     "raw_input_rows": 357378
+    }
+   ]
+  },
+  {
+   "variant": "08",
+   "band": "S1",
+   "query": "Q2",
+   "n_files": 52,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 8996652,
+   "physical_input": "2450950B",
+   "physical_input_positions": 357378,
+   "processed_input_positions": 357378,
+   "total_drivers_query": 7,
+   "leaf_stage_drivers": [
+    2
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141055_00383_mdytu.0",
+     "leaf": false,
+     "total_drivers": 5,
+     "completed_drivers": 5,
+     "physical_input": "0B",
+     "raw_input_rows": 2
+    },
+    {
+     "stage": "20261121_141055_00383_mdytu.1",
+     "leaf": true,
+     "total_drivers": 2,
+     "completed_drivers": 2,
+     "physical_input": "2450950B",
+     "raw_input_rows": 357378
+    }
+   ]
+  },
+  {
+   "variant": "08",
+   "band": "S1",
+   "query": "Q3",
+   "n_files": 52,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 8996652,
+   "physical_input": "2631179B",
+   "physical_input_positions": 357378,
+   "processed_input_positions": 357378,
+   "total_drivers_query": 10,
+   "leaf_stage_drivers": [
+    2
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141056_00385_mdytu.0",
+     "leaf": false,
+     "total_drivers": 1,
+     "completed_drivers": 1,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141056_00385_mdytu.1",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141056_00385_mdytu.2",
+     "leaf": false,
+     "total_drivers": 4,
+     "completed_drivers": 4,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141056_00385_mdytu.3",
+     "leaf": true,
+     "total_drivers": 2,
+     "completed_drivers": 2,
+     "physical_input": "2631179B",
+     "raw_input_rows": 357378
+    }
+   ]
+  },
+  {
+   "variant": "08",
+   "band": "S6",
+   "query": "Q1",
+   "n_files": 52,
+   "files_touched_metadata": 27,
+   "bytes_touched_metadata": 233120398,
+   "physical_input": "42066928B",
+   "physical_input_positions": 9858718,
+   "processed_input_positions": 9858718,
+   "total_drivers_query": 50,
+   "leaf_stage_drivers": [
+    47
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141057_00388_mdytu.0",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 47
+    },
+    {
+     "stage": "20261121_141057_00388_mdytu.1",
+     "leaf": true,
+     "total_drivers": 47,
+     "completed_drivers": 47,
+     "physical_input": "42066928B",
+     "raw_input_rows": 9858718
+    }
+   ]
+  },
+  {
+   "variant": "08",
+   "band": "S6",
+   "query": "Q2",
+   "n_files": 52,
+   "files_touched_metadata": 27,
+   "bytes_touched_metadata": 233120398,
+   "physical_input": "55287646B",
+   "physical_input_positions": 9858718,
+   "processed_input_positions": 9858718,
+   "total_drivers_query": 52,
+   "leaf_stage_drivers": [
+    47
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141059_00390_mdytu.0",
+     "leaf": false,
+     "total_drivers": 5,
+     "completed_drivers": 5,
+     "physical_input": "0B",
+     "raw_input_rows": 47
+    },
+    {
+     "stage": "20261121_141059_00390_mdytu.1",
+     "leaf": true,
+     "total_drivers": 47,
+     "completed_drivers": 47,
+     "physical_input": "55287646B",
+     "raw_input_rows": 9858718
+    }
+   ]
+  },
+  {
+   "variant": "08",
+   "band": "S6",
+   "query": "Q3",
+   "n_files": 52,
+   "files_touched_metadata": 27,
+   "bytes_touched_metadata": 233120398,
+   "physical_input": "60270286B",
+   "physical_input_positions": 9858718,
+   "processed_input_positions": 9858718,
+   "total_drivers_query": 55,
+   "leaf_stage_drivers": [
+    47
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141101_00392_mdytu.0",
+     "leaf": false,
+     "total_drivers": 1,
+     "completed_drivers": 1,
+     "physical_input": "0B",
+     "raw_input_rows": 6
+    },
+    {
+     "stage": "20261121_141101_00392_mdytu.1",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 6
+    },
+    {
+     "stage": "20261121_141101_00392_mdytu.2",
+     "leaf": false,
+     "total_drivers": 4,
+     "completed_drivers": 4,
+     "physical_input": "0B",
+     "raw_input_rows": 254
+    },
+    {
+     "stage": "20261121_141101_00392_mdytu.3",
+     "leaf": true,
+     "total_drivers": 47,
+     "completed_drivers": 47,
+     "physical_input": "60270286B",
+     "raw_input_rows": 9858718
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S1",
+   "query": "Q1",
+   "n_files": 8,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 54905404,
+   "physical_input": "15453425B",
+   "physical_input_positions": 2379760,
+   "processed_input_positions": 2379760,
+   "total_drivers_query": 10,
+   "leaf_stage_drivers": [
+    7
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141102_00395_mdytu.0",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 7
+    },
+    {
+     "stage": "20261121_141102_00395_mdytu.1",
+     "leaf": true,
+     "total_drivers": 7,
+     "completed_drivers": 7,
+     "physical_input": "15453425B",
+     "raw_input_rows": 2379760
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S1",
+   "query": "Q2",
+   "n_files": 8,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 54905404,
+   "physical_input": "15900887B",
+   "physical_input_positions": 2379760,
+   "processed_input_positions": 2379760,
+   "total_drivers_query": 12,
+   "leaf_stage_drivers": [
+    7
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141102_00397_mdytu.0",
+     "leaf": false,
+     "total_drivers": 5,
+     "completed_drivers": 5,
+     "physical_input": "0B",
+     "raw_input_rows": 7
+    },
+    {
+     "stage": "20261121_141102_00397_mdytu.1",
+     "leaf": true,
+     "total_drivers": 7,
+     "completed_drivers": 7,
+     "physical_input": "15900887B",
+     "raw_input_rows": 2379760
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S1",
+   "query": "Q3",
+   "n_files": 8,
+   "files_touched_metadata": 1,
+   "bytes_touched_metadata": 54905404,
+   "physical_input": "17100285B",
+   "physical_input_positions": 2379760,
+   "processed_input_positions": 2379760,
+   "total_drivers_query": 15,
+   "leaf_stage_drivers": [
+    7
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141103_00399_mdytu.0",
+     "leaf": false,
+     "total_drivers": 1,
+     "completed_drivers": 1,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141103_00399_mdytu.1",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141103_00399_mdytu.2",
+     "leaf": false,
+     "total_drivers": 4,
+     "completed_drivers": 4,
+     "physical_input": "0B",
+     "raw_input_rows": 4
+    },
+    {
+     "stage": "20261121_141103_00399_mdytu.3",
+     "leaf": true,
+     "total_drivers": 7,
+     "completed_drivers": 7,
+     "physical_input": "17100285B",
+     "raw_input_rows": 2379760
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S6",
+   "query": "Q1",
+   "n_files": 8,
+   "files_touched_metadata": 5,
+   "bytes_touched_metadata": 281391211,
+   "physical_input": "58930327B",
+   "physical_input_positions": 11941700,
+   "processed_input_positions": 11941700,
+   "total_drivers_query": 43,
+   "leaf_stage_drivers": [
+    40
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141104_00402_mdytu.0",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 40
+    },
+    {
+     "stage": "20261121_141104_00402_mdytu.1",
+     "leaf": true,
+     "total_drivers": 40,
+     "completed_drivers": 40,
+     "physical_input": "58930327B",
+     "raw_input_rows": 11941700
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S6",
+   "query": "Q2",
+   "n_files": 8,
+   "files_touched_metadata": 5,
+   "bytes_touched_metadata": 281391211,
+   "physical_input": "68826066B",
+   "physical_input_positions": 11941700,
+   "processed_input_positions": 11941700,
+   "total_drivers_query": 45,
+   "leaf_stage_drivers": [
+    40
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141105_00404_mdytu.0",
+     "leaf": false,
+     "total_drivers": 5,
+     "completed_drivers": 5,
+     "physical_input": "0B",
+     "raw_input_rows": 40
+    },
+    {
+     "stage": "20261121_141105_00404_mdytu.1",
+     "leaf": true,
+     "total_drivers": 40,
+     "completed_drivers": 40,
+     "physical_input": "68826066B",
+     "raw_input_rows": 11941700
+    }
+   ]
+  },
+  {
+   "variant": "64",
+   "band": "S6",
+   "query": "Q3",
+   "n_files": 8,
+   "files_touched_metadata": 5,
+   "bytes_touched_metadata": 281391211,
+   "physical_input": "74933852B",
+   "physical_input_positions": 11941700,
+   "processed_input_positions": 11941700,
+   "total_drivers_query": 48,
+   "leaf_stage_drivers": [
+    40
+   ],
+   "stages": [
+    {
+     "stage": "20261121_141107_00406_mdytu.0",
+     "leaf": false,
+     "total_drivers": 1,
+     "completed_drivers": 1,
+     "physical_input": "0B",
+     "raw_input_rows": 6
+    },
+    {
+     "stage": "20261121_141107_00406_mdytu.1",
+     "leaf": false,
+     "total_drivers": 3,
+     "completed_drivers": 3,
+     "physical_input": "0B",
+     "raw_input_rows": 6
+    },
+    {
+     "stage": "20261121_141107_00406_mdytu.2",
+     "leaf": false,
+     "total_drivers": 4,
+     "completed_drivers": 4,
+     "physical_input": "0B",
+     "raw_input_rows": 184
+    },
+    {
+     "stage": "20261121_141107_00406_mdytu.3",
+     "leaf": true,
+     "total_drivers": 40,
+     "completed_drivers": 40,
+     "physical_input": "74933852B",
+     "raw_input_rows": 11941700
+    }
+   ]
+  }
+ ]
+}

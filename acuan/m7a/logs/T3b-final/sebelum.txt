@@ -1,0 +1,18 @@
+run_id=T3b-final
+mode=spark
+cmd=sup/t3b_layouts_fixed.py final 6
+study_commit=09ab22c
+start_utc=2026-11-23T14:46:03Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T3b-final pid=18712 user=ardika mulai=2026-11-23T14:46:03Z
+--- docker ps
+dsic2604sup-spark-1 Up 5 seconds
+dsic2604sup-iceberg-rest-1 Up 30 seconds (healthy)
+dsic2604sup-minio-1 Up 4 minutes (healthy)
+--- uptime
+ 14:46:03 up 29 min,  1 user,  load average: 0.29, 0.29, 0.37
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:49:19Z

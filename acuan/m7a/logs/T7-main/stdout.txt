@@ -1,0 +1,34 @@
+T7-main: 72 kondisi x (2+30) blok = 2304 eksekusi
+blok 0 selesai; 72 eksekusi; 5 s
+blok 1 selesai; 144 eksekusi; 10 s
+blok 2 selesai; 216 eksekusi; 14 s
+blok 3 selesai; 288 eksekusi; 19 s
+blok 4 selesai; 360 eksekusi; 23 s
+blok 5 selesai; 432 eksekusi; 27 s
+blok 6 selesai; 504 eksekusi; 32 s
+blok 7 selesai; 576 eksekusi; 36 s
+blok 8 selesai; 648 eksekusi; 40 s
+blok 9 selesai; 720 eksekusi; 45 s
+blok 10 selesai; 792 eksekusi; 49 s
+blok 11 selesai; 864 eksekusi; 53 s
+blok 12 selesai; 936 eksekusi; 57 s
+blok 13 selesai; 1008 eksekusi; 62 s
+blok 14 selesai; 1080 eksekusi; 66 s
+blok 15 selesai; 1152 eksekusi; 70 s
+blok 16 selesai; 1224 eksekusi; 75 s
+blok 17 selesai; 1296 eksekusi; 79 s
+blok 18 selesai; 1368 eksekusi; 83 s
+blok 19 selesai; 1440 eksekusi; 87 s
+blok 20 selesai; 1512 eksekusi; 91 s
+blok 21 selesai; 1584 eksekusi; 95 s
+blok 22 selesai; 1656 eksekusi; 100 s
+blok 23 selesai; 1728 eksekusi; 104 s
+blok 24 selesai; 1800 eksekusi; 108 s
+blok 25 selesai; 1872 eksekusi; 112 s
+blok 26 selesai; 1944 eksekusi; 116 s
+blok 27 selesai; 2016 eksekusi; 121 s
+blok 28 selesai; 2088 eksekusi; 125 s
+blok 29 selesai; 2160 eksekusi; 130 s
+blok 30 selesai; 2232 eksekusi; 134 s
+blok 31 selesai; 2304 eksekusi; 139 s
+SELESAI

@@ -1,0 +1,18 @@
+run_id=T4-explain
+mode=client
+cmd=sup/t4_explain.py
+study_commit=09ab22c
+start_utc=2026-11-23T14:51:51Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=T4-explain pid=32359 user=ardika mulai=2026-11-23T14:51:51Z
+--- docker ps
+dsic2604sup-trino-1 Up 2 minutes (healthy)
+dsic2604sup-iceberg-rest-1 Up 6 minutes (healthy)
+dsic2604sup-minio-1 Up 9 minutes (healthy)
+--- uptime
+ 14:51:51 up 34 min,  1 user,  load average: 7.21, 4.12, 2.03
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T14:51:57Z

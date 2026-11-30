@@ -1,0 +1,66 @@
+meta:
+  table: iceberg.dsic2604.ais_pos_32
+  anchor: '2023-07-07 00:00:00'
+  date_min: '2023-06-30 23:58:37'
+  date_max: '2023-09-30 23:58:13'
+  total_rows: 19014229
+  count_queries: 138
+  calibrated_at_utc: '2026-11-21T02:46:16.284326+00:00'
+  G5_all_within_tolerance: true
+  G6_monotonic: true
+  G6_three_files_identical: true
+bands:
+  S1:
+    target: 0.0001
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 00:13:50'
+    matched_rows: 1901
+    total_rows: 19014229
+    measured: 9.998e-05
+    relative_error: 0.000222
+    accepted: true
+  S2:
+    target: 0.001
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 02:22:59'
+    matched_rows: 19015
+    total_rows: 19014229
+    measured: 0.00100004
+    relative_error: 4.1e-05
+    accepted: true
+  S3:
+    target: 0.01
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-07 20:14:18'
+    matched_rows: 190142
+    total_rows: 19014229
+    measured: 0.00999998
+    relative_error: 2.0e-06
+    accepted: true
+  S4:
+    target: 0.05
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-11 12:25:49'
+    matched_rows: 950709
+    total_rows: 19014229
+    measured: 0.04999987
+    relative_error: 3.0e-06
+    accepted: true
+  S5:
+    target: 0.1
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-07-16 11:47:04'
+    matched_rows: 1901422
+    total_rows: 19014229
+    measured: 0.09999995
+    relative_error: 0.0
+    accepted: true
+  S6:
+    target: 0.5
+    start_ts: '2023-07-07 00:00:00'
+    end_ts: '2023-08-20 09:17:57'
+    matched_rows: 9507112
+    total_rows: 19014229
+    measured: 0.49999987
+    relative_error: 0.0
+    accepted: true

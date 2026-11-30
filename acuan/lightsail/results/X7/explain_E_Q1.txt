@@ -1,0 +1,30 @@
+Trino version: 476
+Fragment 0 [SINGLE]
+    Output layout: [count]
+    Output partitioning: SINGLE []
+    Output[columnNames = [n]]
+    │   Layout: [count:bigint]
+    │   Estimates: {rows: 1 (9B), cpu: 0, memory: 0B, network: 0B}
+    │   n := count
+    └─ Aggregate[type = FINAL]
+       │   Layout: [count:bigint]
+       │   Estimates: {rows: 1 (9B), cpu: 16.94k, memory: 9B, network: 0B}
+       │   count := count(count_0)
+       └─ LocalExchange[partitioning = SINGLE]
+          │   Layout: [count_0:bigint]
+          │   Estimates: {rows: 1927 (16.94kB), cpu: 0, memory: 0B, network: 0B}
+          └─ RemoteSource[sourceFragmentIds = [1]]
+                 Layout: [count_0:bigint]
+
+Fragment 1 [SOURCE]
+    Output layout: [count_0]
+    Output partitioning: SINGLE []
+    Aggregate[type = PARTIAL]
+    │   Layout: [count_0:bigint]
+    │   Estimates: {rows: 1927 (16.94kB), cpu: ?, memory: ?, network: ?}
+    │   count_0 := count(*)
+    └─ ScanFilterProject[table = iceberg:dsic2604.ais_pos_64_ntz$data@3405291412745130712, filterPredicate = (date BETWEEN timestamp(6) '2023-07-07 00:00:00.000000' AND timestamp(6) '2023-07-07 00:13:50.000000')]
+           Layout: []
+           Estimates: {rows: 2363667 (0B), cpu: 20.29M, memory: 0B, network: 0B}/{rows: 1927 (0B), cpu: 20.29M, memory: 0B, network: 0B}/{rows: 1927 (0B), cpu: 0, memory: 0B, network: 0B}
+           date := 1:Date:timestamp(6)
+

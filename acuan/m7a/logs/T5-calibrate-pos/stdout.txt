@@ -1,0 +1,7 @@
+S1 {'target': 0.0001, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-07 00:13:50', 'matched_rows': 1901, 'total_rows': 19014229, 'measured': 9.998e-05, 'relative_error': 0.000222, 'accepted': True}
+S2 {'target': 0.001, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-07 02:22:59', 'matched_rows': 19015, 'total_rows': 19014229, 'measured': 0.00100004, 'relative_error': 4.1e-05, 'accepted': True}
+S3 {'target': 0.01, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-07 20:14:18', 'matched_rows': 190142, 'total_rows': 19014229, 'measured': 0.00999998, 'relative_error': 2e-06, 'accepted': True}
+S4 {'target': 0.05, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-11 12:25:49', 'matched_rows': 950709, 'total_rows': 19014229, 'measured': 0.04999987, 'relative_error': 3e-06, 'accepted': True}
+S5 {'target': 0.1, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-07-16 11:47:04', 'matched_rows': 1901422, 'total_rows': 19014229, 'measured': 0.09999995, 'relative_error': 0.0, 'accepted': True}
+S6 {'target': 0.5, 'start_ts': '2023-07-07 00:00:00', 'end_ts': '2023-08-20 09:17:57', 'matched_rows': 9507112, 'total_rows': 19014229, 'measured': 0.49999987, 'relative_error': 0.0, 'accepted': True}
+SELESAI

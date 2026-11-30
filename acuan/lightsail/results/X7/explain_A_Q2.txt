@@ -1,0 +1,42 @@
+Trino version: 476
+Fragment 0 [SINGLE]
+    Output layout: [expr, expr_0]
+    Output partitioning: SINGLE []
+    Output[columnNames = [avg_sog, max_sog]]
+    │   Layout: [expr:double, expr_0:double]
+    │   Estimates: {rows: 1 (18B), cpu: 0, memory: 0B, network: 0B}
+    │   avg_sog := expr
+    │   max_sog := expr_0
+    └─ Project[]
+       │   Layout: [expr:double, expr_0:double]
+       │   Estimates: {rows: 1 (18B), cpu: 18, memory: 0B, network: 0B}
+       │   expr := CAST(avg AS double)
+       │   expr_0 := CAST(max AS double)
+       └─ LocalExchange[partitioning = ROUND_ROBIN]
+          │   Layout: [avg:real, max:real]
+          │   Estimates: {rows: 1 (10B), cpu: 10, memory: 0B, network: 0B}
+          └─ Aggregate[type = FINAL]
+             │   Layout: [avg:real, max:real]
+             │   Estimates: {rows: 1 (10B), cpu: 112.86k, memory: 10B, network: 0B}
+             │   avg := avg(avg_1)
+             │   max := max(max_2)
+             └─ LocalExchange[partitioning = SINGLE]
+                │   Layout: [avg_1:row(bigint, double), max_2:real]
+                │   Estimates: {rows: 1926 (112.86kB), cpu: 0, memory: 0B, network: 0B}
+                └─ RemoteSource[sourceFragmentIds = [1]]
+                       Layout: [avg_1:row(bigint, double), max_2:real]
+
+Fragment 1 [SOURCE]
+    Output layout: [avg_1, max_2]
+    Output partitioning: SINGLE []
+    Aggregate[type = PARTIAL]
+    │   Layout: [avg_1:row(bigint, double), max_2:real]
+    │   Estimates: {rows: 1926 (112.86kB), cpu: ?, memory: ?, network: ?}
+    │   avg_1 := avg(speedoverground)
+    │   max_2 := max(speedoverground)
+    └─ ScanFilterProject[table = iceberg:dsic2604.ais_pos_64$data@2154539093326563494, filterPredicate = (date BETWEEN timestamp(6) with time zone '2023-07-07 00:00:00.000000 UTC' AND timestamp(6) with time zone '2023-07-07 00:13:50.000000 UTC')]
+           Layout: [speedoverground:real]
+           Estimates: {rows: 2379760 (11.33MB), cpu: 40.83M, memory: 0B, network: 0B}/{rows: 1926 (9.39kB), cpu: 40.83M, memory: 0B, network: 0B}/{rows: 1926 (9.39kB), cpu: 9.39k, memory: 0B, network: 0B}
+           speedoverground := 10:SpeedOverGround:real
+           date := 1:Date:timestamp(6) with time zone
+

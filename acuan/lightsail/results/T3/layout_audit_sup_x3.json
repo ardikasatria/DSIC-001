@@ -1,0 +1,155 @@
+{
+ "generated_utc": "2026-11-22T16:03:51.626918+00:00",
+ "tables": {
+  "ais_pos_128": {
+   "group": "x3",
+   "file_count": 4,
+   "row_count": 19014229,
+   "file_size_mib_median": 106.38757514953613,
+   "file_size_mib_p25": 101.29941773414612,
+   "file_size_mib_p75": 111.61418008804321,
+   "file_size_mib_iqr": 10.314762353897095,
+   "file_size_mib_min": 98.08890438079834,
+   "file_size_mib_max": 115.24003601074219,
+   "file_size_cv": 0.0628754185000743,
+   "total_size_mib": 426.1040906906128,
+   "row_group_mib_median": 6.738463401794434,
+   "row_group_mib_min": 0.428253173828125,
+   "row_group_mib_max": 10.098280906677246,
+   "row_group_count": 63,
+   "row_groups_per_file_median": 16.0,
+   "file_sizes_bytes": [
+    107342294.0,
+    120837936.0,
+    115768622.0,
+    102853671.0
+   ]
+  },
+  "ais_pos_256": {
+   "group": "x3",
+   "file_count": 2,
+   "row_count": 19014229,
+   "file_size_mib_median": 212.35086154937744,
+   "file_size_mib_p25": 208.92935419082642,
+   "file_size_mib_p75": 215.77236890792847,
+   "file_size_mib_iqr": 6.843014717102051,
+   "file_size_mib_min": 205.5078468322754,
+   "file_size_mib_max": 219.1938762664795,
+   "file_size_cv": 0.03222503863263517,
+   "total_size_mib": 424.7017230987549,
+   "row_group_mib_median": 7.65073299407959,
+   "row_group_mib_min": 2.5069093704223633,
+   "row_group_mib_max": 10.282678604125977,
+   "row_group_count": 61,
+   "row_groups_per_file_median": 30.5,
+   "file_sizes_bytes": [
+    229841438.0,
+    215490596.0
+   ]
+  },
+  "ais_pos_128_ntz": {
+   "group": "x3_ntz",
+   "file_count": 4,
+   "row_count": 19014229,
+   "file_size_mib_median": 104.66528224945068,
+   "file_size_mib_p25": 102.74806141853333,
+   "file_size_mib_p75": 108.45935893058777,
+   "file_size_mib_iqr": 5.711297512054443,
+   "file_size_mib_min": 100.44870376586914,
+   "file_size_mib_max": 116.38928413391113,
+   "file_size_cv": 0.056274655444468434,
+   "total_size_mib": 426.16855239868164,
+   "row_group_mib_median": 6.736959457397461,
+   "row_group_mib_min": 0.6823768615722656,
+   "row_group_mib_max": 10.144574165344238,
+   "row_group_count": 63,
+   "row_groups_per_file_median": 15.5,
+   "file_sizes_bytes": [
+    108542835.0,
+    122043010.0,
+    105328100.0,
+    110956171.0
+   ]
+  },
+  "ais_pos_256_ntz": {
+   "group": "x3_ntz",
+   "file_count": 2,
+   "row_count": 19014229,
+   "file_size_mib_median": 212.07299423217773,
+   "file_size_mib_p25": 209.85554027557373,
+   "file_size_mib_p75": 214.29044818878174,
+   "file_size_mib_iqr": 4.434907913208008,
+   "file_size_mib_min": 207.63808631896973,
+   "file_size_mib_max": 216.50790214538574,
+   "file_size_cv": 0.02091217662703751,
+   "total_size_mib": 424.14598846435547,
+   "row_group_mib_median": 7.633344650268555,
+   "row_group_mib_min": 5.802521705627441,
+   "row_group_mib_max": 10.098280906677246,
+   "row_group_count": 60,
+   "row_groups_per_file_median": 30.0,
+   "file_sizes_bytes": [
+    227024990.0,
+    217724314.0
+   ]
+  }
+ },
+ "gates": {
+  "x3": {
+   "G3_largest_feasible": {
+    "file_count": 2,
+    "minimum_required": 8,
+    "preferred": 16,
+    "feasible": false,
+    "preferred_met": false
+   },
+   "G3_adjacent_separation": [
+    {
+     "smaller_median_mib": 106.38757514953613,
+     "larger_median_mib": 212.35086154937744,
+     "median_ratio": 1.9960118580661468,
+     "iqr_overlap": false,
+     "range_overlap": false,
+     "separated": true
+    }
+   ],
+   "G4_row_group_control": {
+    "row_group_mib_median_by_variant": {
+     "ais_pos_128": 6.738463401794434,
+     "ais_pos_256": 7.65073299407959
+    },
+    "relative_spread": 0.13538243630472513,
+    "controlled": true
+   },
+   "row_counts_equal": true
+  },
+  "x3_ntz": {
+   "G3_largest_feasible": {
+    "file_count": 2,
+    "minimum_required": 8,
+    "preferred": 16,
+    "feasible": false,
+    "preferred_met": false
+   },
+   "G3_adjacent_separation": [
+    {
+     "smaller_median_mib": 104.66528224945068,
+     "larger_median_mib": 212.07299423217773,
+     "median_ratio": 2.0262019045316313,
+     "iqr_overlap": false,
+     "range_overlap": false,
+     "separated": true
+    }
+   ],
+   "G4_row_group_control": {
+    "row_group_mib_median_by_variant": {
+     "ais_pos_128_ntz": 6.736959457397461,
+     "ais_pos_256_ntz": 7.633344650268555
+    },
+    "relative_spread": 0.1330548593233444,
+    "controlled": true
+   },
+   "row_counts_equal": true
+  }
+ }
+}

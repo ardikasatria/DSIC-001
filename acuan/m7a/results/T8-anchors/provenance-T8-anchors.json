@@ -1,0 +1,13 @@
+{
+  "study_commit": "09ab22c",
+  "profile": "ec2-m7a.2xlarge|trino476-cpuset2-7-cpus6-mem10g|minio-cpuset0-1-cpus2-mem4g|DL-30",
+  "config_sha256": {
+    "configs/queries.yaml": "f9adffef090deed99430e24cbc63bdf676c0c86a640cf81031f739fb54f36c66",
+    "infra/trino/catalog/iceberg.properties": "fe20eeb09df0480badbb8cf5a3e80e502caebfa2457c4972c7dd566c083ceb40",
+    "sup/docker/compose.yaml": "9d0e004f99ba79f1de6be806c7b6ba3a94802954354c93cc559f15869d6e0ef8",
+    "sup/lib.py": "de75805b3e2e9c226abdc2985d3b80610ac500591bc56eb395a7e7b4c9c19aee",
+    "sup/plans/T8-anchors.yaml": "0d5a978bcce3a996ebde213208a35af0c0dace898183787badfef71067168134",
+    "results-sup/T5/bands_anchors.yaml": "6801bffadf0a617d45e301a0d99cc5cc4d55649c7f319984f5330d89c2652e03",
+    "sup/bench.py": "1b6d2ca14f3fbbf0ccdf0102aacd69dcdced686245d18bea935016ea6a1564a4"
+  }
+}

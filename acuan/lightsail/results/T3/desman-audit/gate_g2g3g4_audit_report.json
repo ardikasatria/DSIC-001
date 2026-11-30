@@ -1,0 +1,98 @@
+{
+  "audit_date": "2026-11-21T02:43:56.244050+00:00",
+  "gates": {
+    "G2": {
+      "status": "PASSED",
+      "variants_found": 4,
+      "variants_expected": 4
+    },
+    "G3": {
+      "status": "PASSED",
+      "separation_results": [
+        {
+          "pair": "8vs16",
+          "smaller_median_mib": 7.810508728027344,
+          "larger_median_mib": 14.811469078063965,
+          "median_ratio": 1.896351389367798,
+          "iqr_overlap": false,
+          "range_overlap": true,
+          "separated": true
+        },
+        {
+          "pair": "16vs32",
+          "smaller_median_mib": 14.811469078063965,
+          "larger_median_mib": 27.229915142059326,
+          "median_ratio": 1.8384344590360242,
+          "iqr_overlap": false,
+          "range_overlap": true,
+          "separated": true
+        },
+        {
+          "pair": "32vs64",
+          "smaller_median_mib": 27.229915142059326,
+          "larger_median_mib": 51.933528423309326,
+          "median_ratio": 1.907223292925096,
+          "iqr_overlap": false,
+          "range_overlap": false,
+          "separated": true
+        }
+      ],
+      "feasibility": {
+        "file_count": 8,
+        "minimum_required": 8,
+        "preferred": 16,
+        "feasible": true,
+        "preferred_met": false
+      }
+    },
+    "G4": {
+      "status": "FAILED",
+      "row_group_control": {
+        "row_group_mib_median_by_variant": {
+          "8": 8.41527509689331,
+          "16": 8.558916568756104,
+          "32": 9.942965507507324,
+          "64": 10.558625221252441
+        },
+        "relative_spread": 0.25469757074850674,
+        "controlled": false
+      },
+      "id_chunk_preserved": true
+    }
+  },
+  "variant_summaries": {
+    "08mib": {
+      "file_count": 68,
+      "row_count": 19014229,
+      "file_size_mib_median": 7.810508728027344,
+      "file_size_mib_iqr": 1.2158892154693604,
+      "row_group_mib_median": 8.41527509689331,
+      "total_size_mib": 425.2375259399414
+    },
+    "16mib": {
+      "file_count": 30,
+      "row_count": 19014229,
+      "file_size_mib_median": 14.811469078063965,
+      "file_size_mib_iqr": 1.3576083183288574,
+      "row_group_mib_median": 8.558916568756104,
+      "total_size_mib": 421.22630882263184
+    },
+    "32mib": {
+      "file_count": 16,
+      "row_count": 19014229,
+      "file_size_mib_median": 27.229915142059326,
+      "file_size_mib_iqr": 1.9456048011779785,
+      "row_group_mib_median": 9.942965507507324,
+      "total_size_mib": 416.85979747772217
+    },
+    "64mib": {
+      "file_count": 8,
+      "row_count": 19014229,
+      "file_size_mib_median": 51.933528423309326,
+      "file_size_mib_iqr": 1.8444466590881348,
+      "row_group_mib_median": 10.558625221252441,
+      "total_size_mib": 411.38991355895996
+    }
+  },
+  "overall": "FAILED"
+}

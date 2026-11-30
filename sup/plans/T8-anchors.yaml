@@ -1,0 +1,13 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# T8 sensitivitas titik jangkar (Bagian 3.7): Q2, band S1 dan S6, jangkar -3/-1/0/+1/+3 hari,
+# 4 varian, 2 + 10 blok.
+run_id: T8-anchors
+bands_file: results-sup/T5/bands_anchors.yaml
+tables: {"8": ais_pos_08, "16": ais_pos_16, "32": ais_pos_32, "64": ais_pos_64}
+queries: [Q2]
+bands: ["S1@anchor-3d", "S1@anchor-1d", "S1@anchor+0d", "S1@anchor+1d", "S1@anchor+3d",
+        "S6@anchor-3d", "S6@anchor-1d", "S6@anchor+0d", "S6@anchor+1d", "S6@anchor+3d"]
+warmup_blocks: 2
+measured_blocks: 10
+seed_base: 8300
+output: results-sup/T8-anchors/runs.jsonl

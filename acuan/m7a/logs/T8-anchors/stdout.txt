@@ -1,0 +1,14 @@
+T8-anchors: 40 kondisi x (2+10) blok = 480 eksekusi
+blok 0 selesai; 40 eksekusi; 4 s
+blok 1 selesai; 80 eksekusi; 7 s
+blok 2 selesai; 120 eksekusi; 10 s
+blok 3 selesai; 160 eksekusi; 13 s
+blok 4 selesai; 200 eksekusi; 17 s
+blok 5 selesai; 240 eksekusi; 20 s
+blok 6 selesai; 280 eksekusi; 23 s
+blok 7 selesai; 320 eksekusi; 26 s
+blok 8 selesai; 360 eksekusi; 30 s
+blok 9 selesai; 400 eksekusi; 33 s
+blok 10 selesai; 440 eksekusi; 36 s
+blok 11 selesai; 480 eksekusi; 39 s
+SELESAI

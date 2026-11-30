@@ -1,0 +1,14 @@
+T8-shuffled: 54 kondisi x (2+10) blok = 648 eksekusi
+blok 0 selesai; 54 eksekusi; 9 s
+blok 1 selesai; 108 eksekusi; 17 s
+blok 2 selesai; 162 eksekusi; 26 s
+blok 3 selesai; 216 eksekusi; 34 s
+blok 4 selesai; 270 eksekusi; 42 s
+blok 5 selesai; 324 eksekusi; 49 s
+blok 6 selesai; 378 eksekusi; 57 s
+blok 7 selesai; 432 eksekusi; 65 s
+blok 8 selesai; 486 eksekusi; 73 s
+blok 9 selesai; 540 eksekusi; 81 s
+blok 10 selesai; 594 eksekusi; 89 s
+blok 11 selesai; 648 eksekusi; 98 s
+SELESAI

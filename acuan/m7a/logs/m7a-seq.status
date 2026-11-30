@@ -1,0 +1,147 @@
+=== m7a-seq dari T2; commit 09ab22c 2026-11-23T14:41:52Z
+ Network dsic2604sup_default Creating 
+ Network dsic2604sup_default Created 
+ Container dsic2604sup-minio-1 Creating 
+ Container dsic2604sup-minio-1 Created 
+ Container dsic2604sup-minio-init-1 Creating 
+ Container dsic2604sup-minio-init-1 Created 
+ Container dsic2604sup-iceberg-rest-1 Creating 
+ Container dsic2604sup-iceberg-rest-1 Created 
+ Container dsic2604sup-minio-1 Starting 
+ Container dsic2604sup-minio-1 Started 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-iceberg-rest-1 Starting 
+ Container dsic2604sup-iceberg-rest-1 Started 
+BERHENTI: REST TIDAK SIAP 2026-11-23T14:43:59Z
+--- ulang setelah chown volumes/catalog ke 1000:1000 (UID pengguna kontainer iceberg-rest)
+=== m7a-seq dari T2; commit 09ab22c 2026-11-23T14:45:32Z
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-iceberg-rest-1 Starting 
+ Container dsic2604sup-iceberg-rest-1 Started 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-trino-1 Creating 
+ Container dsic2604sup-trino-1 Created 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-trino-1 Starting 
+ Container dsic2604sup-trino-1 Started 
+T2 mulai 2026-11-23T14:45:51Z
+T2 rc=0 2026-11-23T14:45:57Z
+ Container dsic2604sup-trino-1 Stopping 
+ Container dsic2604sup-trino-1 Stopped 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-spark-1 Creating 
+ Container dsic2604sup-spark-1 Created 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-spark-1 Starting 
+ Container dsic2604sup-spark-1 Started 
+T3b-final mulai 2026-11-23T14:46:03Z
+T3b-final rc=0 2026-11-23T14:49:19Z
+ Container dsic2604sup-spark-1 Stopping 
+ Container dsic2604sup-spark-1 Stopped 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-trino-1 Starting 
+ Container dsic2604sup-trino-1 Started 
+T3b-audit-v2 mulai 2026-11-23T14:49:45Z
+T3b-audit-v2 rc=0 2026-11-23T14:50:18Z
+T3b-audit-desman mulai 2026-11-23T14:50:18Z
+T3b-audit-desman rc=0 2026-11-23T14:50:32Z
+T3b-rg-diag mulai 2026-11-23T14:50:32Z
+T3b-rg-diag rc=0 2026-11-23T14:50:45Z
+T5-calibrate-pos mulai 2026-11-23T14:50:45Z
+T5-calibrate-pos rc=0 2026-11-23T14:51:09Z
+T5-calibrate-anchors mulai 2026-11-23T14:51:09Z
+T5-calibrate-anchors rc=0 2026-11-23T14:51:42Z
+T5-calibrate-spec mulai 2026-11-23T14:51:42Z
+T5-calibrate-spec rc=0 2026-11-23T14:51:50Z
+bands_ais_pos SAMA
+bands_anchors SAMA
+bands_ais_spec SAMA
+T8-q4-sample mulai 2026-11-23T14:51:50Z
+T8-q4-sample rc=0 2026-11-23T14:51:51Z
+T4-explain mulai 2026-11-23T14:51:51Z
+T4-explain rc=0 2026-11-23T14:51:57Z
+T6-noise mulai 2026-11-23T14:51:57Z
+T6-noise rc=0 2026-11-23T14:52:00Z
+T6-report mulai 2026-11-23T14:52:00Z
+T6-report rc=0 2026-11-23T14:52:01Z
+T7-main mulai 2026-11-23T14:52:01Z
+T7-main rc=0 2026-11-23T14:54:20Z
+T8-shuffled mulai 2026-11-23T14:54:20Z
+T8-shuffled rc=0 2026-11-23T14:55:58Z
+T8-spec mulai 2026-11-23T14:55:58Z
+T8-spec rc=0 2026-11-23T14:56:09Z
+T8-anchors mulai 2026-11-23T14:56:09Z
+T8-anchors rc=0 2026-11-23T14:56:49Z
+T8-q4 mulai 2026-11-23T14:56:49Z
+T8-q4 rc=0 2026-11-23T14:59:34Z
+T9-main mulai 2026-11-23T14:59:34Z
+T9-main rc=0 2026-11-23T15:00:03Z
+T9-t8 mulai 2026-11-23T15:00:03Z
+T9-t8 rc=0 2026-11-23T15:00:07Z
+ Container dsic2604sup-trino-1 Stopping 
+ Container dsic2604sup-trino-1 Stopped 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-spark-1 Starting 
+ Container dsic2604sup-spark-1 Started 
+X6-build mulai 2026-11-23T15:00:13Z
+X6-build rc=0 2026-11-23T15:06:29Z
+ Container dsic2604sup-spark-1 Stopping 
+ Container dsic2604sup-spark-1 Stopped 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-trino-1 Starting 
+ Container dsic2604sup-trino-1 Started 
+XA-x6 mulai 2026-11-23T15:06:55Z
+XA-x6 rc=0 2026-11-23T15:06:56Z
+ Container dsic2604sup-trino-1 Stopping 
+ Container dsic2604sup-trino-1 Stopped 
+ Container dsic2604sup-iceberg-rest-1 Stopping 
+ Container dsic2604sup-iceberg-rest-1 Stopped 
+ Container dsic2604sup-minio-init-1 Stopping 
+ Container dsic2604sup-minio-init-1 Stopped 
+ Container dsic2604sup-minio-1 Stopping 
+ Container dsic2604sup-minio-1 Stopped 
+SELESAI 2026-11-23T15:06:57Z

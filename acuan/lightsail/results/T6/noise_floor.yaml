@@ -1,0 +1,52 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# Dibekukan sebelum T7 (DL-11)
+generated_utc: '2026-11-21T14:14:06.098828+00:00'
+metric: elapsed_ms
+query: Q2
+variant: '32'
+band: S3
+n_measured: 50
+n_finished: 50
+n_failed: 0
+median_ms: 172.625
+q1_ms: 145.4375
+q3_ms: 199.53750000000002
+tau_noise_iqr_relative: 0.3133960897900074
+cv: 0.2649416179710938
+min_ms: 123.17
+max_ms: 364.98
+sarle_bimodality_coefficient: 0.543038440101539
+bimodal_flag: false
+histogram:
+  counts:
+  - 12
+  - 11
+  - 6
+  - 10
+  - 5
+  - 1
+  - 2
+  - 0
+  - 2
+  - 0
+  - 0
+  - 1
+  edges_ms:
+  - 123.17
+  - 143.32
+  - 163.47
+  - 183.62
+  - 203.77
+  - 223.92
+  - 244.08
+  - 264.23
+  - 284.38
+  - 304.53
+  - 324.68
+  - 344.83
+  - 364.98
+duration_ms_secondary:
+  median: 184.37850708141923
+  tau_iqr_relative: 0.30341881774117396
+host_steal_jiffies_total: 1
+queued_ms_max: 2.67

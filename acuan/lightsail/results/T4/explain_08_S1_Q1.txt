@@ -1,0 +1,42 @@
+Trino version: 476
+Queued: 270.53us, Analysis: 15.91ms, Planning: 40.16ms, Execution: 243.42ms
+Fragment 1 [SINGLE]
+    CPU: 970.44us, Scheduled: 5.80ms, Blocked 210.39ms (Input: 138.26ms, Output: 0.00ns), Input: 2 rows (18B); per task: avg.: 2.00 std.dev.: 0.00, Output: 1 row (9B)
+    Peak Memory: 192B, Tasks count: 1; per task: max: 192B
+    Output layout: [count]
+    Output partitioning: SINGLE []
+    Aggregate[type = FINAL]
+    │   Layout: [count:bigint]
+    │   Estimates: {rows: 1 (9B), cpu: 18.77k, memory: 9B, network: 0B}
+    │   CPU: 0.00ns (0.00%), Scheduled: 0.00ns (0.00%), Blocked: 0.00ns (0.00%), Output: 1 row (9B)
+    │   Input avg.: 2.00 rows, Input std.dev.: 0.00%
+    │   count := count(count_0)
+    └─ LocalExchange[partitioning = SINGLE]
+       │   Layout: [count_0:bigint]
+       │   Estimates: {rows: 2136 (18.77kB), cpu: 0, memory: 0B, network: 0B}
+       │   CPU: 0.00ns (0.00%), Scheduled: 2.00ms (3.17%), Blocked: 68.00ms (33.01%), Output: 2 rows (18B)
+       │   Input avg.: 1.00 rows, Input std.dev.: 0.00%
+       └─ RemoteSource[sourceFragmentIds = [2]]
+              Layout: [count_0:bigint]
+              CPU: 0.00ns (0.00%), Scheduled: 0.00ns (0.00%), Blocked: 138.00ms (66.99%), Output: 2 rows (18B)
+              Input avg.: 1.00 rows, Input std.dev.: 0.00%
+
+Fragment 2 [SOURCE]
+    CPU: 18.60ms, Scheduled: 61.36ms, Blocked 0.00ns (Input: 0.00ns, Output: 0.00ns), Input: 357378 rows (4.43MB); per task: avg.: 357378.00 std.dev.: 0.00, Output: 2 rows (18B)
+    Peak Memory: 160B, Tasks count: 1; per task: max: 160B
+    Output layout: [count_0]
+    Output partitioning: SINGLE []
+    Aggregate[type = PARTIAL]
+    │   Layout: [count_0:bigint]
+    │   Estimates: {rows: 2136 (18.77kB), cpu: ?, memory: ?, network: ?}
+    │   CPU: 0.00ns (0.00%), Scheduled: 0.00ns (0.00%), Blocked: 0.00ns (0.00%), Output: 2 rows (18B)
+    │   Input avg.: 950.50 rows, Input std.dev.: 100.00%
+    │   count_0 := count(*)
+    └─ ScanFilterProject[table = iceberg:dsic2604.ais_pos_08$data@6035347918679374761, filterPredicate = (date BETWEEN timestamp(6) with time zone '2023-07-07 00:00:00.000000 UTC' AND timestamp(6) with time zone '2023-07-07 00:13:50.000000 UTC')]
+           Layout: []
+           Estimates: {rows: 357378 (0B), cpu: 4.43M, memory: 0B, network: 0B}/{rows: 2136 (0B), cpu: 4.43M, memory: 0B, network: 0B}/{rows: 2136 (0B), cpu: 0, memory: 0B, network: 0B}
+           CPU: 18.00ms (100.00%), Scheduled: 61.00ms (96.83%), Blocked: 0.00ns (0.00%), Output: 1901 rows (0B)
+           Input avg.: 178689.00 rows, Input std.dev.: 41.31%
+           date := 1:Date:timestamp(6) with time zone
+           Input: 357378 rows (4.43MB), Filtered: 99.47%, Physical input: 2.09MB, Physical input time: 33.17ms, Splits: 2, Splits generation wait time: 9.16ms
+

@@ -1,0 +1,13 @@
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# T8 urutan baris acak (Bagian 3.10 butir 3): varian acak 08/32/64 dan pasangan
+# terurutnya di blok yang SAMA, Q1-Q3, band S1/S4/S6, 2 + 10 blok.
+run_id: T8-shuffled
+bands_file: results-sup/T5/bands_ais_pos.yaml
+tables: {"8": ais_pos_08, "32": ais_pos_32, "64": ais_pos_64,
+         "8s": ais_pos_08_shuffled, "32s": ais_pos_32_shuffled, "64s": ais_pos_64_shuffled}
+queries: [Q1, Q2, Q3]
+bands: [S1, S4, S6]
+warmup_blocks: 2
+measured_blocks: 10
+seed_base: 8100
+output: results-sup/T8-shuffled/runs.jsonl

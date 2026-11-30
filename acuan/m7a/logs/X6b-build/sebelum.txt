@@ -1,0 +1,18 @@
+run_id=X6b-build
+mode=spark
+cmd=sup/t3b_layouts_fixed.py wcb 6 30
+study_commit=597b858
+start_utc=2026-11-23T15:54:21Z
+--- who
+--- kunci
+DIPEGANG:
+  lab=2604-sup run=X6b-build pid=64177 user=ardika mulai=2026-11-23T15:54:21Z
+--- docker ps
+dsic2604sup-spark-1 Up 5 seconds
+dsic2604sup-iceberg-rest-1 Up 8 seconds (healthy)
+dsic2604sup-minio-1 Up 14 seconds (healthy)
+--- uptime
+ 15:54:21 up  1:37,  1 user,  load average: 0.00, 0.00, 0.19
+--- kontainer lab lain (DL-24) cpu_total=0%
+tidak ada
+end_utc=2026-11-23T16:12:08Z

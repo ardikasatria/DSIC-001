@@ -1,0 +1,4 @@
+tulis /w/results-sup/T3/rg_diag_ais_pos_08.csv
+tulis /w/results-sup/T3/rg_diag_ais_pos_16.csv
+tulis /w/results-sup/T3/rg_diag_ais_pos_32.csv
+tulis /w/results-sup/T3/rg_diag_ais_pos_64.csv

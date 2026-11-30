@@ -1,0 +1,38 @@
+=== x6b-seq; commit 597b858 2026-11-23T15:54:06Z
+ Container dsic2604sup-minio-1 Starting 
+ Container dsic2604sup-minio-1 Started 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-iceberg-rest-1 Starting 
+ Container dsic2604sup-iceberg-rest-1 Started 
+ Container dsic2604sup-trino-1 Stopping 
+ Container dsic2604sup-trino-1 Stopped 
+ Container dsic2604sup-iceberg-rest-1 Running 
+ Container dsic2604sup-minio-1 Running 
+ Container dsic2604sup-minio-1 Waiting 
+ Container dsic2604sup-minio-1 Healthy 
+ Container dsic2604sup-minio-init-1 Starting 
+ Container dsic2604sup-minio-init-1 Started 
+ Container dsic2604sup-minio-init-1 Waiting 
+ Container dsic2604sup-minio-init-1 Exited 
+ Container dsic2604sup-spark-1 Starting 
+ Container dsic2604sup-spark-1 Started 
+X6b-build mulai 2026-11-23T15:54:21Z
+X6b-build rc=0 2026-11-23T16:12:08Z
+ Container dsic2604sup-spark-1 Stopping 
+ Container dsic2604sup-spark-1 Stopped 
+XA-x6b mulai 2026-11-23T16:12:18Z
+XA-x6b rc=0 2026-11-23T16:12:19Z
+ Container dsic2604sup-trino-1 Stopping 
+ Container dsic2604sup-trino-1 Stopped 
+ Container dsic2604sup-iceberg-rest-1 Stopping 
+ Container dsic2604sup-iceberg-rest-1 Stopped 
+ Container dsic2604sup-minio-init-1 Stopping 
+ Container dsic2604sup-minio-init-1 Stopped 
+ Container dsic2604sup-minio-1 Stopping 
+ Container dsic2604sup-minio-1 Stopped 
+SELESAI 2026-11-23T16:12:20Z

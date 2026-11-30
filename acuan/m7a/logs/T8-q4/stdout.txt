@@ -1,0 +1,8 @@
+T8-q4: 200 kondisi x (1+5) blok = 1200 eksekusi
+blok 0 selesai; 200 eksekusi; 35 s
+blok 1 selesai; 400 eksekusi; 61 s
+blok 2 selesai; 600 eksekusi; 87 s
+blok 3 selesai; 800 eksekusi; 113 s
+blok 4 selesai; 1000 eksekusi; 139 s
+blok 5 selesai; 1200 eksekusi; 165 s
+SELESAI

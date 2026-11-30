@@ -1,0 +1,148 @@
+# =============================================================================
+# SUPERVISOR PROPOSED SOLUTION — NOT STUDENT EVIDENCE
+# sup/docker/compose.yaml — testbed DSIC-2604 untuk reproduksi
+#
+# Isinya sama dengan gabungan compose.yaml + m7a.yaml yang dipakai run acuan m7a
+# (repo studi pembimbing, commit 09ab22c). Yang diubah hanya hal berikut:
+#   1. Batas CPU/RAM dibaca dari profil/<nama>.env, bukan ditulis di sini.
+#      Nilai profil/m7a.env = nilai run acuan (DL-30 butir 2).
+#   2. Data disimpan di ${REPRO_ROOT}/volumes (folder milik yang menjalankan),
+#      sehingga volume dan hasil run acuan tidak tersentuh.
+#   3. Citra Trino dan katalog REST dikunci dengan digest yang tercatat di
+#      acuan/m7a/results/T2/environment_snapshot_sup.txt. Tag bisa dipindahkan
+#      penerbitnya; digest tidak.
+#   4. Citra Spark dibangun oleh `repro.sh siapkan`, bukan oleh Compose.
+#
+# Jangan dijalankan langsung. Pakai repro.sh, karena ia mengisi semua variabel.
+#
+# KONSEP cpuset vs cpus
+#   cpus   = kuota waktu CPU; proses boleh berpindah-pindah inti.
+#   cpuset = daftar inti yang boleh dipakai. Trino dikunci ke inti 2-7 agar
+#            MinIO, katalog, klien, dan OS (inti 0-1) tidak merebut inti Trino.
+# =============================================================================
+
+services:
+  # LANGKAH 1 — object store: tempat berkas Parquet dan metadata Iceberg.
+  minio:
+    image: ${IMG_MINIO}
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports: ["127.0.0.1:19000:9000"]      # hanya dapat diakses dari VM ini
+    volumes: ["${REPRO_ROOT}/volumes/minio:/data"]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:9000/minio/health/live"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    cpuset: ${MINIO_CPUSET}
+    cpus: ${MINIO_CPUS}
+    mem_limit: ${MINIO_MEM}
+    memswap_limit: ${MINIO_MEM}          # sama dengan mem_limit = tanpa swap
+
+  # LANGKAH 2 — membuat bucket sekali, lalu selesai.
+  minio-init:
+    image: ${IMG_CLIENT}
+    depends_on:
+      minio:
+        condition: service_healthy
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_BUCKET: ${MINIO_BUCKET}
+    entrypoint:
+      - python
+      - -c
+      - |
+        import os, boto3
+        s3 = boto3.client("s3", endpoint_url="http://minio:9000", region_name="us-east-1",
+                          aws_access_key_id=os.environ["MINIO_ROOT_USER"],
+                          aws_secret_access_key=os.environ["MINIO_ROOT_PASSWORD"])
+        b = os.environ["MINIO_BUCKET"]
+        if b not in [x["Name"] for x in s3.list_buckets()["Buckets"]]:
+            s3.create_bucket(Bucket=b)
+        print("buckets:", [x["Name"] for x in s3.list_buckets()["Buckets"]])
+    restart: "no"
+
+  # LANGKAH 3 — katalog Iceberg: menyimpan "tabel X menunjuk ke metadata Y".
+  #   Spark (penulis) dan Trino (pembaca) memakai katalog yang sama.
+  iceberg-rest:
+    image: apache/iceberg-rest-fixture:1.9.1@sha256:1cd0b86579b423cf260508bc8bdbb0220268f2447b86ddef71482baf74aca1d7
+    depends_on:
+      minio-init:
+        condition: service_completed_successfully
+    ports: ["127.0.0.1:18181:8181"]
+    environment:
+      CATALOG_WAREHOUSE: ${ICEBERG_WAREHOUSE}
+      CATALOG_IO__IMPL: org.apache.iceberg.aws.s3.S3FileIO
+      CATALOG_S3_ENDPOINT: ${MINIO_ENDPOINT}
+      CATALOG_S3_PATH__STYLE__ACCESS: "true"
+      # SQLite di berkas (bukan di memori), supaya daftar tabel bertahan saat restart.
+      # Proses ini memakai UID 1000; `repro.sh siapkan` mengatur pemilik foldernya.
+      CATALOG_URI: jdbc:sqlite:file:/catalog/iceberg_catalog.db
+      CATALOG_JDBC_USER: user
+      CATALOG_JDBC_PASSWORD: password
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      AWS_REGION: us-east-1
+    volumes: ["${REPRO_ROOT}/volumes/catalog:/catalog"]
+    cpuset: ${REST_CPUSET}
+    cpus: 1.0
+    mem_limit: 1g
+    memswap_limit: 1g
+
+  # LANGKAH 4 — mesin kueri yang DIUKUR.
+  trino:
+    image: trinodb/trino:476@sha256:00125e40d063bc4816d165482f6044872b18b56026fb959d3b28ce1f96ffbbee
+    depends_on:
+      - iceberg-rest
+    ports: ["127.0.0.1:18080:8080"]
+    volumes: ["../../infra/trino/catalog:/etc/trino/catalog:ro"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      ICEBERG_CATALOG_URI: ${ICEBERG_CATALOG_URI}
+      ICEBERG_WAREHOUSE: ${ICEBERG_WAREHOUSE}
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+    healthcheck:
+      test: ["CMD", "trino", "--execute", "SELECT 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+    cpuset: ${TRINO_CPUSET}
+    cpus: ${TRINO_CPUS}
+    mem_limit: ${TRINO_MEM}
+    memswap_limit: ${TRINO_MEM}
+
+  # LANGKAH 5 — penulis tata letak. Hanya menyala pada T3b, X6, dan X6b
+  #   (profil "layout"). Trino dimatikan selama itu agar keduanya tidak berebut inti.
+  spark:
+    profiles: ["layout"]
+    image: ${IMG_SPARK}
+    user: "0"
+    depends_on:
+      - iceberg-rest
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+      AWS_REGION: us-east-1
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_BUCKET: ${MINIO_BUCKET}
+      ICEBERG_CATALOG_URI: ${ICEBERG_CATALOG_URI}
+      ICEBERG_WAREHOUSE: ${ICEBERG_WAREHOUSE}
+      MINIO_ENDPOINT: ${MINIO_ENDPOINT}
+      SPARK_HOME: /opt/spark
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - "../..:/workspace:rw"
+      - "${DATASET_DIR}:/workspace/Dataset:ro"
+      - "${REPRO_ROOT}/volumes/ivy:/root/.ivy2"
+      - "${REPRO_ROOT}/results-sup:/workspace/results-sup"
+    working_dir: /workspace
+    command: ["sleep", "infinity"]
+    cpuset: ${SPARK_CPUSET}
+    cpus: ${SPARK_CPUS}
+    mem_limit: ${SPARK_MEM}
+    memswap_limit: ${SPARK_MEM}

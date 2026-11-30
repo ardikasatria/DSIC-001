@@ -1,0 +1,98 @@
+{
+  "audit_date": "2026-11-23T14:50:32.673664+00:00",
+  "gates": {
+    "G2": {
+      "status": "PASSED",
+      "variants_found": 4,
+      "variants_expected": 4
+    },
+    "G3": {
+      "status": "PASSED",
+      "separation_results": [
+        {
+          "pair": "8vs16",
+          "smaller_median_mib": 8.141151905059814,
+          "larger_median_mib": 15.288772583007812,
+          "median_ratio": 1.8779618365191877,
+          "iqr_overlap": false,
+          "range_overlap": false,
+          "separated": true
+        },
+        {
+          "pair": "16vs32",
+          "smaller_median_mib": 15.288772583007812,
+          "larger_median_mib": 28.165233612060547,
+          "median_ratio": 1.8422167939997904,
+          "iqr_overlap": false,
+          "range_overlap": false,
+          "separated": true
+        },
+        {
+          "pair": "32vs64",
+          "smaller_median_mib": 28.165233612060547,
+          "larger_median_mib": 53.429858684539795,
+          "median_ratio": 1.8970145755034946,
+          "iqr_overlap": false,
+          "range_overlap": false,
+          "separated": true
+        }
+      ],
+      "feasibility": {
+        "file_count": 8,
+        "minimum_required": 8,
+        "preferred": 16,
+        "feasible": true,
+        "preferred_met": false
+      }
+    },
+    "G4": {
+      "status": "PASSED",
+      "row_group_control": {
+        "row_group_mib_median_by_variant": {
+          "8": 6.632660865783691,
+          "16": 6.65313720703125,
+          "32": 7.640241622924805,
+          "64": 7.69839334487915
+        },
+        "relative_spread": 0.16067947700949367,
+        "controlled": true
+      },
+      "id_chunk_preserved": true
+    }
+  },
+  "variant_summaries": {
+    "08mib": {
+      "file_count": 52,
+      "row_count": 19014229,
+      "file_size_mib_median": 8.141151905059814,
+      "file_size_mib_iqr": 0.9951436519622803,
+      "row_group_mib_median": 6.632660865783691,
+      "total_size_mib": 425.4422483444214
+    },
+    "16mib": {
+      "file_count": 28,
+      "row_count": 19014229,
+      "file_size_mib_median": 15.288772583007812,
+      "file_size_mib_iqr": 1.665977954864502,
+      "row_group_mib_median": 6.65313720703125,
+      "total_size_mib": 419.850136756897
+    },
+    "32mib": {
+      "file_count": 15,
+      "row_count": 19014229,
+      "file_size_mib_median": 28.165233612060547,
+      "file_size_mib_iqr": 2.721754550933838,
+      "row_group_mib_median": 7.640241622924805,
+      "total_size_mib": 421.65589714050293
+    },
+    "64mib": {
+      "file_count": 8,
+      "row_count": 19014229,
+      "file_size_mib_median": 53.429858684539795,
+      "file_size_mib_iqr": 1.729914665222168,
+      "row_group_mib_median": 7.69839334487915,
+      "total_size_mib": 423.903751373291
+    }
+  },
+  "overall": "PASSED"
+}
